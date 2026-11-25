@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Share2 } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Share2 } from "lucide-react";
 import { siteConfig, type Locale } from "@/lib/site-config";
 import { letterStyleKeys, pathFor, platformKeys, type StylePageKey } from "@/lib/routes";
 import { getDictionary, getHome, getStylePages } from "@/lib/i18n";
@@ -11,6 +12,7 @@ import { ContentSections } from "@/components/ContentSections";
 import { Faqs } from "@/components/Faqs";
 import { JsonLd } from "@/components/JsonLd";
 import { PageLinkCards } from "@/components/PageLinkCards";
+import { latestPostIds, PostCards } from "@/components/pages/BlogViews";
 
 const cardPreviewStyle: Partial<Record<StylePageKey, StyleId>> = {
   cursive: "boldScript",
@@ -96,6 +98,23 @@ export function HomeView({ locale }: { locale: Locale }) {
         <div className="mt-5">
           <PageLinkCards cards={letterStyleKeys.map(card)} />
         </div>
+      </section>
+
+      {/* Newest posts: direct links from the homepage so new articles get crawled and indexed. */}
+      <section aria-labelledby="latest-posts-heading" className="mx-auto mt-14 max-w-5xl px-4">
+        <h2 id="latest-posts-heading" className="text-2xl font-semibold tracking-tight text-ink">
+          {dict.blog.latestHeading}
+        </h2>
+        <div className="mt-5">
+          <PostCards locale={locale} ids={latestPostIds(locale, 4)} headingLevel={3} />
+        </div>
+        <Link
+          href={pathFor(locale, "blog")}
+          className="mt-6 inline-flex items-center gap-2 font-medium text-accent underline-offset-4 hover:underline"
+        >
+          {dict.blog.allPosts}
+          <ArrowRight aria-hidden="true" className="size-4" />
+        </Link>
       </section>
 
       <div className="mx-auto mt-14 max-w-3xl px-4">

@@ -71,6 +71,10 @@ export interface Dictionary {
     ctaText: string;
     ctaButton: string;
     allPosts: string;
+    /** Home page section listing the newest posts. */
+    latestHeading: string;
+    /** Style/platform page section linking posts about that topic. */
+    guidesHeading: string;
   };
   common: {
     breadcrumbLabel: string;

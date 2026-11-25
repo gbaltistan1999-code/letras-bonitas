@@ -84,6 +84,8 @@ const pt: Dictionary = {
     ctaText: "Digite seu nome ou frase no gerador e copie o estilo que mais gostar.",
     ctaButton: "Abrir o gerador",
     allPosts: "Todos os artigos",
+    latestHeading: "Novidades do blog",
+    guidesHeading: "Guias relacionados",
   },
   styleNames: {
     script: "Cursiva",

@@ -11,6 +11,7 @@ import { Faqs } from "@/components/Faqs";
 import { Generator } from "@/components/generator/Generator";
 import { JsonLd } from "@/components/JsonLd";
 import { PageLinkCards } from "@/components/PageLinkCards";
+import { postIdsForPage, PostCards } from "@/components/pages/BlogViews";
 
 /** Layout shared by all style and platform pages. */
 export function StylePageView({ locale, pageKey }: { locale: Locale; pageKey: StylePageKey }) {
@@ -18,6 +19,7 @@ export function StylePageView({ locale, pageKey }: { locale: Locale; pageKey: St
   const home = getHome(locale);
   const pages = getStylePages(locale);
   const page = pages[pageKey];
+  const guides = postIdsForPage(locale, pageKey);
   const crumbs = [
     { name: dict.common.home, path: pathFor(locale, "home") },
     { name: page.label, path: pathFor(locale, pageKey) },
@@ -60,6 +62,17 @@ export function StylePageView({ locale, pageKey }: { locale: Locale; pageKey: St
           </div>
         </section>
       </article>
+
+      {guides.length ? (
+        <section aria-labelledby="guides-heading" className="mx-auto mt-14 max-w-5xl px-4">
+          <h2 id="guides-heading" className="text-2xl font-semibold tracking-tight text-ink">
+            {dict.blog.guidesHeading}
+          </h2>
+          <div className="mt-5">
+            <PostCards locale={locale} ids={guides} headingLevel={3} />
+          </div>
+        </section>
+      ) : null}
 
       <section aria-labelledby="related-heading" className="mx-auto mt-14 max-w-5xl px-4">
         <h2 id="related-heading" className="text-2xl font-semibold tracking-tight text-ink">

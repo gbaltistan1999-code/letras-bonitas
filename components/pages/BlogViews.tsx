@@ -4,8 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { siteConfig, type Locale } from "@/lib/site-config";
-import { absoluteUrl, pathFor } from "@/lib/routes";
-import { blogPostPath, blogSlugs, postIdFromSlug, postIdsIn, type BlogPostId } from "@/lib/blog-routes";
+import { absoluteUrl, pathFor, type StylePageKey } from "@/lib/routes";
+import { blogPostPath, blogSlugs, postIdFromSlug, postIdsIn, postsForPage, type BlogPostId } from "@/lib/blog-routes";
 import { fmt, getBlogPost, getDictionary } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
 import { blogPostingSchema, breadcrumbSchema, faqSchema, graph, webPageSchema } from "@/lib/schema";
@@ -18,6 +18,15 @@ import { RichText } from "@/components/RichText";
 /** Posts published in this language, newest first; ties keep registry order. */
 function sortedIds(locale: Locale): BlogPostId[] {
   return postIdsIn(locale).sort((a, b) => getBlogPost(locale, b).published.localeCompare(getBlogPost(locale, a).published));
+}
+
+/** The newest `count` posts in this language. */
+export const latestPostIds = (locale: Locale, count: number) => sortedIds(locale).slice(0, count);
+
+/** Posts linked from a style/platform page, limited to those published in this language. */
+export function postIdsForPage(locale: Locale, pageKey: StylePageKey, max = 2): BlogPostId[] {
+  const available = postIdsIn(locale);
+  return postsForPage[pageKey].filter((id) => available.includes(id)).slice(0, max);
 }
 
 /** Path of a post known to exist in this language. */
@@ -47,7 +56,7 @@ function PostMeta({ locale, published, readMinutes }: { locale: Locale; publishe
   );
 }
 
-function PostCards({ locale, ids, headingLevel = 2 }: { locale: Locale; ids: BlogPostId[]; headingLevel?: 2 | 3 }) {
+export function PostCards({ locale, ids, headingLevel = 2 }: { locale: Locale; ids: BlogPostId[]; headingLevel?: 2 | 3 }) {
   const dict = getDictionary(locale);
   const H = `h${headingLevel}` as const;
   return (

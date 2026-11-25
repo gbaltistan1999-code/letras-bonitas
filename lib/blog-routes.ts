@@ -8,6 +8,7 @@
  * for exactly the languages listed (checked at build time by getPostsFor()).
  */
 import { locales, type Locale } from "./site-config";
+import type { StylePageKey } from "./routes";
 
 export const blogPostIds = ["birthday", "newYear2027", "christmas", "instagramBio", "squareBoxes", "freeFireNick"] as const;
 export type BlogPostId = (typeof blogPostIds)[number];
@@ -70,3 +71,33 @@ export function postIdFromSlug(locale: Locale, slug: string): BlogPostId | null 
   for (const id of blogPostIds) if (blogSlugs[id][locale] === slug) return id;
   return null;
 }
+
+/**
+ * Posts linked from each style/platform page ("Related guides"), most relevant
+ * first. Posts not published in a page's language are skipped, and at most two
+ * are shown. These links give every post internal links from topical pages
+ * (not only from the blog index), which helps crawling and indexing.
+ */
+export const postsForPage: Record<StylePageKey, BlogPostId[]> = {
+  cursive: ["birthday", "christmas"],
+  gothic: ["newYear2027", "christmas"],
+  small: ["instagramBio", "squareBoxes"],
+  strike: ["squareBoxes", "instagramBio"],
+  nick: ["freeFireNick", "instagramBio"],
+  freefire: ["freeFireNick", "squareBoxes"],
+  instagram: ["instagramBio", "birthday"],
+  tiktok: ["instagramBio", "birthday"],
+  whatsapp: ["birthday", "christmas"],
+  discord: ["squareBoxes", "freeFireNick"],
+  bold: ["instagramBio", "birthday"],
+  italic: ["instagramBio", "squareBoxes"],
+  bubble: ["birthday", "newYear2027"],
+  square: ["squareBoxes", "freeFireNick"],
+  underline: ["squareBoxes", "instagramBio"],
+  upsideDown: ["squareBoxes", "birthday"],
+  weird: ["squareBoxes", "freeFireNick"],
+  symbols: ["christmas", "newYear2027"],
+  aesthetic: ["instagramBio", "birthday"],
+  gamer: ["freeFireNick", "squareBoxes"],
+  kaomoji: ["birthday", "squareBoxes"],
+};
