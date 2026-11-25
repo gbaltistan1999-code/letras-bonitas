@@ -298,6 +298,199 @@ const posts: BlogPosts = {
     },
     related: ["instagramBio", "squareBoxes"],
   },
+  christmas: {
+    metaTitle: "Feliz Natal com Letras Bonitas 🎄 Copiar e Colar (2026)",
+    metaDescription:
+      "\"Feliz Natal\" em letras bonitas para copiar e colar: estilos, frases, símbolos natalinos e nomes para WhatsApp, Instagram e Facebook. Grátis.",
+    title: "Feliz Natal com letras bonitas: textos, frases e símbolos para copiar e colar",
+    excerpt:
+      "\"Feliz Natal\" em letras bonitas, frases natalinas decoradas, símbolos e nomes prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok.",
+    published: "2026-11-25",
+    readMinutes: 5,
+    intro:
+      "Quer desejar um Feliz Natal diferente de todos os outros? Aqui você encontra \"Feliz Natal\" escrito em letras bonitas, frases natalinas decoradas, símbolos e nomes prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok. Sem baixar nada e totalmente grátis.",
+    sections: [
+      {
+        heading: "\"Feliz Natal\" em letras bonitas",
+        blocks: [
+          {
+            type: "p",
+            text: "Quer escrever a sua própria mensagem? Use o nosso gerador de [letras bonitas para copiar e colar](home) e escolha entre mais de 200 estilos. Enquanto isso, toque em \"Copiar\" no seu estilo favorito:",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓝𝓪𝓽𝓪𝓵" },
+              { label: "Cursiva fina", text: "ℱℯ𝓁𝒾𝓏 𝒩𝒶𝓉𝒶𝓁" },
+              { label: "Gótica", text: "𝔉𝔢𝔩𝔦𝔷 𝔑𝔞𝔱𝔞𝔩" },
+              { label: "Gótica negrito", text: "𝕱𝖊𝖑𝖎𝖟 𝕹𝖆𝖙𝖆𝖑" },
+              { label: "Negrito", text: "𝐅𝐞𝐥𝐢𝐳 𝐍𝐚𝐭𝐚𝐥" },
+              { label: "Itálico", text: "𝘍𝘦𝘭𝘪𝘻 𝘕𝘢𝘵𝘢𝘭" },
+              { label: "Traço duplo", text: "𝔽𝕖𝕝𝕚𝕫 ℕ𝕒𝕥𝕒𝕝" },
+              { label: "Pequenas", text: "ꜰᴇʟɪᴢ ɴᴀᴛᴀʟ" },
+              { label: "Bolhas", text: "Ⓕⓔⓛⓘⓩ Ⓝⓐⓣⓐⓛ" },
+              { label: "Quadrados", text: "🅵🅴🅻🅸🆉 🅽🅰🆃🅰🅻" },
+              { label: "Sobrescrito", text: "ᶠᵉˡⁱᶻ ⁿᵃᵗᵃˡ" },
+              { label: "Máquina de escrever", text: "𝙵𝚎𝚕𝚒𝚣 𝙽𝚊𝚝𝚊𝚕" },
+            ],
+          },
+          { type: "p", text: "Mais estilos em [letras cursivas](cursive) e [letras góticas](gothic)." },
+        ],
+      },
+      {
+        heading: "Feliz Natal decorado com símbolos natalinos",
+        blocks: [
+          { type: "p", text: "Combinações prontas para o seu status, stories e mensagens:" },
+          {
+            type: "copy",
+            items: [
+              "🎄 𝓕𝓮𝓵𝓲𝔃 𝓝𝓪𝓽𝓪𝓵 🎄",
+              "❄ 𝔉𝔢𝔩𝔦𝔷 𝔑𝔞𝔱𝔞𝔩 ❄",
+              "★彡 𝐅𝐞𝐥𝐢𝐳 𝐍𝐚𝐭𝐚𝐥 彡★",
+              "꧁🎅 Feliz Natal 🎅꧂",
+              "⋆｡˚❄ ꜰᴇʟɪᴢ ɴᴀᴛᴀʟ ❄˚｡⋆",
+              "🔔 𝘍𝘦𝘭𝘪𝘻 𝘕𝘢𝘵𝘢𝘭 🔔",
+              "✨🎁 𝕱𝖊𝖑𝖎𝖟 𝕹𝖆𝖙𝖆𝖑 🎁✨",
+              "☀️🎄 𝔽𝕖𝕝𝕚𝕫 ℕ𝕒𝕥𝕒𝕝 🎄☀️",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos natalinos para copiar",
+        blocks: [
+          { type: "p", text: "Adicione a qualquer texto para dar um toque de Natal:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Árvores e personagens", text: "🎄 🎅 🤶 ⛄ ☃ 🦌" },
+              { label: "Neve e estrelas", text: "❄ ❅ ❆ ⭐ ★ ☆ ✨ ⋆" },
+              { label: "Presentes e festa", text: "🎁 🔔 🕯 🍪 🥂 🎀" },
+              { label: "Natal no verão", text: "☀️ 🏖️ 🍉 🥭 🌴 🍹" },
+              { label: "Decorativos", text: "꧁ ꧂ 彡 ｡ ˚ ♡ ❥" },
+            ],
+          },
+          {
+            type: "note",
+            text: "☀️ Curiosidade: no Brasil o Natal cai no verão. Por isso, junto com a neve e o Papai Noel, muita gente usa ☀️ e 🏖️ nas mensagens de fim de ano.",
+          },
+        ],
+      },
+      {
+        heading: "Frases de Feliz Natal com letras bonitas",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Para a família", text: "🎄 𝓠𝓾𝓮 𝓮𝓼𝓽𝓮 𝓝𝓪𝓽𝓪𝓵 𝓮𝓷𝓬𝓱𝓪 𝓸 𝓼𝓮𝓾 𝓵𝓪𝓻 𝓭𝓮 𝓪𝓶𝓸𝓻 🎄" },
+              { label: "Para a família", text: "✨ 𝘍𝘦𝘭𝘪𝘻 𝘕𝘢𝘵𝘢𝘭 𝘱𝘢𝘳𝘢 𝘵𝘰𝘥𝘢 𝘢 𝘮𝘪𝘯𝘩𝘢 𝘧𝘢𝘮𝘪́𝘭𝘪𝘢 ✨" },
+              { label: "Para os amigos", text: "⭐ ʙᴏᴀꜱ ꜰᴇꜱᴛᴀꜱ, ᴀᴍɪɢᴏꜱ ⭐" },
+              { label: "Para os amigos", text: "❄ 𝐏𝐚𝐳, 𝐚𝐦𝐨𝐫 𝐞 𝐟𝐞𝐥𝐢𝐜𝐢𝐝𝐚𝐝𝐞 𝐧𝐞𝐬𝐭𝐞 𝐍𝐚𝐭𝐚𝐥 ❄" },
+              { label: "Para o seu amor", text: "🎁 𝔒 𝔪𝔢𝔩𝔥𝔬𝔯 𝔭𝔯𝔢𝔰𝔢𝔫𝔱𝔢 𝔢́ 𝔱𝔢𝔯 𝔳𝔬𝔠𝔢̂ 🎁" },
+              { label: "Para o seu amor", text: "♡ 𝓕𝓮𝓵𝓲𝔃 𝓝𝓪𝓽𝓪𝓵, 𝓶𝓮𝓾 𝓪𝓶𝓸𝓻 ♡" },
+              { label: "Para o trabalho", text: "🎄 𝐎𝐛𝐫𝐢𝐠𝐚𝐝𝐨 𝐩𝐞𝐥𝐚 𝐜𝐨𝐧𝐟𝐢𝐚𝐧𝐜̧𝐚. 𝐅𝐞𝐥𝐢𝐳 𝐍𝐚𝐭𝐚𝐥! 🎄" },
+              { label: "Para o trabalho", text: "🔔 𝔽𝕖𝕝𝕚𝕫 ℕ𝕒𝕥𝕒𝕝 𝕖 𝕗𝕖𝕝𝕚𝕫 𝟚𝟘𝟚𝟟 🔔" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nomes natalinos para WhatsApp e Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "Para o seu perfil: coloque um símbolo no seu nome durante dezembro, por exemplo ❄ 𝓐𝓷𝓪 ❄, 🎅 𝐌𝐚𝐭𝐞𝐮𝐬 🎅 ou 🎄 𝔏𝔲𝔫𝔞 🎄.",
+          },
+          { type: "p", text: "Para grupos de WhatsApp:" },
+          {
+            type: "copy",
+            items: [
+              "🎁 𝔄𝔪𝔦𝔤𝔬 𝔖𝔢𝔠𝔯𝔢𝔱𝔬 🎁",
+              "⭐ 𝘊𝘦𝘪𝘢 𝘥𝘦 𝘕𝘢𝘵𝘢𝘭 ⭐",
+              "🦌 ℕ𝕒𝕥𝕒𝕝 𝕖𝕞 𝔽𝕒𝕞𝕚́𝕝𝕚𝕒 🦌",
+              "⛄ 𝐎𝐬 𝐄𝐥𝐟𝐨𝐬 ⛄",
+              "🎄 𝓕𝓪𝓶𝓲́𝓵𝓲𝓪 𝓷𝓸 𝓝𝓪𝓽𝓪𝓵 🎄",
+            ],
+          },
+          { type: "p", text: "Mais ideias em [letras para WhatsApp](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Onde usar Feliz Natal com letras bonitas",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "WhatsApp: status, mensagens, nome de perfil e nome de grupos.",
+              "Instagram: stories, posts, bio e nome. Mais em [letras para Instagram](instagram).",
+              "Facebook e TikTok: posts, comentários e descrições.",
+              "Cartões digitais: cole no Canva ou em outros apps de design.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Como escrever Feliz Natal em letras bonitas",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Abra o nosso [gerador de letras bonitas](home).",
+              "Digite \"Feliz Natal\" ou a sua mensagem completa.",
+              "Escolha o estilo que você mais gostar.",
+              "Toque em \"Copiar\" e adicione símbolos natalinos se quiser.",
+              "Cole o texto no WhatsApp, Instagram ou onde quiser compartilhar.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Dicas para as suas mensagens de Natal",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Acentos e ç: o Unicode não tem letras acentuadas nos estilos decorativos. O nosso gerador mantém os acentos adicionando-os como um caractere combinado, mas em alguns celulares eles podem aparecer um pouco deslocados, por exemplo em \"família\" ou \"você\". Se acontecer, use símbolos em volta do texto normal, como ✨ Feliz Natal em família ✨.",
+              "Se aparecerem quadradinhos (□): o celular de quem recebe não tem aquele caractere. Os estilos mais seguros são negrito, cursiva e pequenas. Mais detalhes em [por que algumas letras aparecem como quadradinhos](blog:squareBoxes).",
+              "Não exagere: uma mensagem longa toda em letras decoradas é difícil de ler. Decore a saudação e deixe o resto normal.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Como escrevo Feliz Natal com letras bonitas?",
+        a: "Copie um dos estilos desta página ou digite \"Feliz Natal\" no nosso [gerador](home) e escolha o estilo que preferir.",
+      },
+      {
+        q: "Funciona no WhatsApp?",
+        a: "Sim. Você pode colar \"Feliz Natal\" em letras bonitas em mensagens, status, no seu nome de perfil e no nome dos grupos.",
+      },
+      {
+        q: "Por que os acentos ficam estranhos em alguns estilos?",
+        a: "Porque o padrão Unicode não inclui letras acentuadas nos estilos decorativos. O gerador mantém o acento como um caractere separado, e em alguns celulares ele pode aparecer deslocado. Se acontecer, use símbolos em volta do texto normal.",
+      },
+      {
+        q: "Posso usar essas letras em cartões de Natal?",
+        a: "Sim. Você pode colar em cartões digitais e em apps como o Canva. Para cartões impressos, confira antes se todas as letras aparecem bem.",
+      },
+      {
+        q: "É grátis?",
+        a: "Sim. Todos os textos e o gerador são grátis, sem cadastro nem downloads.",
+      },
+    ],
+    outro: {
+      heading: "Compartilhe o Natal com estilo",
+      blocks: [
+        {
+          type: "p",
+          text: "Agora você tem tudo para mandar um Feliz Natal diferente. Copie o seu estilo favorito, combine com símbolos natalinos ou crie o seu no nosso [gerador de letras bonitas](home). Boas festas! 🎄",
+        },
+      ],
+    },
+    related: ["birthday", "instagramBio"],
+  },
   instagramBio: {
     metaTitle: "Como Colocar Letras Bonitas na Bio do Instagram | LetrasHub",
     metaDescription:

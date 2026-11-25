@@ -23,6 +23,8 @@ export const blogSlugs: Record<BlogPostId, Partial<Record<Locale, string>>> = {
   },
   christmas: {
     es: "feliz-navidad-letras-bonitas",
+    pt: "feliz-natal-letras-bonitas",
+    en: "merry-christmas-fancy-text",
   },
   instagramBio: {
     es: "letras-bonitas-biografia-instagram",

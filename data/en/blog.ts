@@ -275,6 +275,205 @@ const posts: BlogPosts = {
     },
     related: ["instagramBio", "squareBoxes"],
   },
+  christmas: {
+    metaTitle: "Merry Christmas in Fancy Text 🎄 Copy and Paste (2026)",
+    metaDescription:
+      "\"Merry Christmas\" in fancy text to copy and paste: styles, wishes, Christmas symbols and names for WhatsApp, Instagram and Facebook. Free.",
+    title: "Merry Christmas in fancy text: styles, wishes and symbols to copy and paste",
+    excerpt:
+      "\"Merry Christmas\" in fancy fonts, decorated holiday wishes, Christmas symbols and names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok.",
+    published: "2026-11-25",
+    readMinutes: 5,
+    intro:
+      "Want to send a Merry Christmas that doesn't look like everyone else's? Here you'll find \"Merry Christmas\" in fancy text, decorated holiday wishes, symbols and names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok. Nothing to download, and completely free.",
+    sections: [
+      {
+        heading: "\"Merry Christmas\" in fancy text",
+        blocks: [
+          {
+            type: "p",
+            text: "Want to write your own message? Use our [fancy text generator](home) and choose from more than 200 styles. In the meantime, tap \"Copy\" on your favorite style:",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold cursive", text: "𝓜𝓮𝓻𝓻𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼" },
+              { label: "Thin cursive", text: "ℳℯ𝓇𝓇𝓎 𝒞𝒽𝓇𝒾𝓈𝓉𝓂𝒶𝓈" },
+              { label: "Gothic", text: "𝔐𝔢𝔯𝔯𝔶 ℭ𝔥𝔯𝔦𝔰𝔱𝔪𝔞𝔰" },
+              { label: "Bold gothic", text: "𝕸𝖊𝖗𝖗𝖞 𝕮𝖍𝖗𝖎𝖘𝖙𝖒𝖆𝖘" },
+              { label: "Bold", text: "𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬" },
+              { label: "Italic", text: "𝘔𝘦𝘳𝘳𝘺 𝘊𝘩𝘳𝘪𝘴𝘵𝘮𝘢𝘴" },
+              { label: "Double-struck", text: "𝕄𝕖𝕣𝕣𝕪 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤" },
+              { label: "Small caps", text: "ᴍᴇʀʀʏ ᴄʜʀɪꜱᴛᴍᴀꜱ" },
+              { label: "Bubbles", text: "Ⓜⓔⓡⓡⓨ Ⓒⓗⓡⓘⓢⓣⓜⓐⓢ" },
+              { label: "Squares", text: "🅼🅴🆁🆁🆈 🅲🅷🆁🅸🆂🆃🅼🅰🆂" },
+              { label: "Superscript", text: "ᵐᵉʳʳʸ ᶜʰʳⁱˢᵗᵐᵃˢ" },
+              { label: "Typewriter", text: "𝙼𝚎𝚛𝚛𝚢 𝙲𝚑𝚛𝚒𝚜𝚝𝚖𝚊𝚜" },
+            ],
+          },
+          { type: "p", text: "More styles in [cursive text](cursive) and [gothic text](gothic)." },
+        ],
+      },
+      {
+        heading: "Merry Christmas decorated with holiday symbols",
+        blocks: [
+          { type: "p", text: "Ready-made combos for your status, stories and messages:" },
+          {
+            type: "copy",
+            items: [
+              "🎄 𝓜𝓮𝓻𝓻𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼 🎄",
+              "❄ 𝔐𝔢𝔯𝔯𝔶 ℭ𝔥𝔯𝔦𝔰𝔱𝔪𝔞𝔰 ❄",
+              "★彡 𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬 彡★",
+              "꧁🎅 Merry Christmas 🎅꧂",
+              "⋆｡˚❄ ᴍᴇʀʀʏ ᴄʜʀɪꜱᴛᴍᴀꜱ ❄˚｡⋆",
+              "🔔 𝘔𝘦𝘳𝘳𝘺 𝘊𝘩𝘳𝘪𝘴𝘵𝘮𝘢𝘴 🔔",
+              "✨🎁 𝕸𝖊𝖗𝖗𝖞 𝕮𝖍𝖗𝖎𝖘𝖙𝖒𝖆𝖘 🎁✨",
+              "⛄ 𝕄𝕖𝕣𝕣𝕪 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 ⛄",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Happy Holidays and Season's Greetings",
+        blocks: [
+          { type: "p", text: "Prefer a greeting that works for everyone? These are great for work chats and mixed groups:" },
+          {
+            type: "copy",
+            items: [
+              "✨ 𝓗𝓪𝓹𝓹𝔂 𝓗𝓸𝓵𝓲𝓭𝓪𝔂𝓼 ✨",
+              "❄ 𝐒𝐞𝐚𝐬𝐨𝐧'𝐬 𝐆𝐫𝐞𝐞𝐭𝐢𝐧𝐠𝐬 ❄",
+              "⋆｡˚ ʜᴀᴘᴘʏ ʜᴏʟɪᴅᴀʏꜱ ˚｡⋆",
+              "🎁 𝔚𝔞𝔯𝔪 𝔴𝔦𝔰𝔥𝔢𝔰 𝔣𝔬𝔯 𝔱𝔥𝔢 𝔰𝔢𝔞𝔰𝔬𝔫 🎁",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Christmas symbols to copy",
+        blocks: [
+          { type: "p", text: "Add them to any text for a festive touch:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Trees and characters", text: "🎄 🎅 🤶 ⛄ ☃ 🦌" },
+              { label: "Snow and stars", text: "❄ ❅ ❆ ⭐ ★ ☆ ✨ ⋆" },
+              { label: "Gifts and celebration", text: "🎁 🔔 🕯 🍪 🥂 🎀" },
+              { label: "Decorative", text: "꧁ ꧂ 彡 ｡ ˚ ♡ ❥" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Christmas wishes in fancy text",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "For family", text: "🎄 𝓜𝓪𝔂 𝓽𝓱𝓲𝓼 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼 𝓯𝓲𝓵𝓵 𝔂𝓸𝓾𝓻 𝓱𝓸𝓶𝓮 𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮 🎄" },
+              { label: "For family", text: "✨ 𝘔𝘦𝘳𝘳𝘺 𝘊𝘩𝘳𝘪𝘴𝘵𝘮𝘢𝘴 𝘵𝘰 𝘮𝘺 𝘸𝘩𝘰𝘭𝘦 𝘧𝘢𝘮𝘪𝘭𝘺 ✨" },
+              { label: "For friends", text: "⭐ ʜᴀᴘᴘʏ ʜᴏʟɪᴅᴀʏꜱ, ꜰʀɪᴇɴᴅꜱ ⭐" },
+              { label: "For friends", text: "❄ 𝐏𝐞𝐚𝐜𝐞, 𝐥𝐨𝐯𝐞 𝐚𝐧𝐝 𝐣𝐨𝐲 𝐭𝐡𝐢𝐬 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬 ❄" },
+              { label: "For your partner", text: "🎁 𝔗𝔥𝔢 𝔟𝔢𝔰𝔱 𝔤𝔦𝔣𝔱 𝔦𝔰 𝔥𝔞𝔳𝔦𝔫𝔤 𝔶𝔬𝔲 🎁" },
+              { label: "For your partner", text: "♡ 𝓜𝓮𝓻𝓻𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼, 𝓶𝔂 𝓵𝓸𝓿𝓮 ♡" },
+              { label: "For work", text: "🎄 𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫 𝐭𝐫𝐮𝐬𝐭. 𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬! 🎄" },
+              { label: "For work", text: "🔔 𝕄𝕖𝕣𝕣𝕪 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 𝕒𝕟𝕕 ℍ𝕒𝕡𝕡𝕪 𝟚𝟘𝟚𝟟 🔔" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Christmas names for WhatsApp and Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "For your profile: add a symbol to your name during December, for example ❄ 𝓐𝓷𝓪 ❄, 🎅 𝐋𝐞𝐨 🎅 or 🎄 𝔏𝔲𝔫𝔞 🎄.",
+          },
+          { type: "p", text: "For WhatsApp groups:" },
+          {
+            type: "copy",
+            items: [
+              "🎁 𝔖𝔢𝔠𝔯𝔢𝔱 𝔖𝔞𝔫𝔱𝔞 🎁",
+              "⭐ 𝘊𝘩𝘳𝘪𝘴𝘵𝘮𝘢𝘴 𝘌𝘷𝘦 𝘊𝘳𝘦𝘸 ⭐",
+              "🦌 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 𝔻𝕚𝕟𝕟𝕖𝕣 🦌",
+              "⛄ 𝐓𝐡𝐞 𝐄𝐥𝐯𝐞𝐬 ⛄",
+              "🎄 𝓕𝓪𝓶𝓲𝓵𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼 🎄",
+            ],
+          },
+          { type: "p", text: "More ideas in [WhatsApp fonts](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Where to use Merry Christmas in fancy text",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "WhatsApp: status, messages, profile name and group names.",
+              "Instagram: stories, posts, bio and name. More in [Instagram fonts](instagram).",
+              "Facebook and TikTok: posts, comments and descriptions.",
+              "Digital cards: paste it into Canva or other design apps.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How to write Merry Christmas in fancy text",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Open our [fancy text generator](home).",
+              "Type \"Merry Christmas\" or your full message.",
+              "Pick the style you like best.",
+              "Tap \"Copy\" and add Christmas symbols if you like.",
+              "Paste the text into WhatsApp, Instagram or wherever you want to share it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Tips for your Christmas messages",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "If you see boxes (□): the recipient's phone doesn't have that character. The safest styles are bold, cursive and small caps. More details in [why fancy text sometimes shows boxes](blog:squareBoxes).",
+              "Don't overdo it: a long message entirely in decorated letters is hard to read. Style the greeting and leave the rest plain.",
+              "Keep names searchable: if you add symbols to your profile name for December, keep your real name in plain letters too so friends can still find you.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I write Merry Christmas in fancy text?",
+        a: "Copy one of the styles on this page or type \"Merry Christmas\" into our [generator](home) and pick the style you like.",
+      },
+      {
+        q: "Does it work on WhatsApp?",
+        a: "Yes. You can paste \"Merry Christmas\" in fancy text into messages, status updates, your profile name and group names.",
+      },
+      {
+        q: "Can I use this text on Christmas cards?",
+        a: "Yes. You can paste it into digital cards and apps like Canva. For printed cards, check first that every letter displays correctly.",
+      },
+      {
+        q: "Is it free?",
+        a: "Yes. All the text and the generator are free, with no sign-up or downloads.",
+      },
+    ],
+    outro: {
+      heading: "Share Christmas in style",
+      blocks: [
+        {
+          type: "p",
+          text: "You now have everything you need to send a Merry Christmas that stands out. Copy your favorite style, add some Christmas symbols or create your own with our [fancy text generator](home). Happy holidays! 🎄",
+        },
+      ],
+    },
+    related: ["birthday", "instagramBio"],
+  },
   instagramBio: {
     metaTitle: "How to Use Fancy Fonts in Your Instagram Bio | LetrasHub",
     metaDescription:
