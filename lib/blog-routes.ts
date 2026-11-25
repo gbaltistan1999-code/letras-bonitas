@@ -9,10 +9,15 @@
  */
 import { locales, type Locale } from "./site-config";
 
-export const blogPostIds = ["newYear2027", "christmas", "instagramBio", "squareBoxes", "freeFireNick"] as const;
+export const blogPostIds = ["birthday", "newYear2027", "christmas", "instagramBio", "squareBoxes", "freeFireNick"] as const;
 export type BlogPostId = (typeof blogPostIds)[number];
 
 export const blogSlugs: Record<BlogPostId, Partial<Record<Locale, string>>> = {
+  birthday: {
+    es: "feliz-cumpleanos-letras-bonitas",
+    pt: "feliz-aniversario-letras-bonitas",
+    en: "happy-birthday-fancy-text",
+  },
   newYear2027: {
     es: "feliz-ano-nuevo-2027-letras-bonitas",
   },

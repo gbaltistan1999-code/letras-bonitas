@@ -1,6 +1,280 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  birthday: {
+    metaTitle: "Happy Birthday in Fancy Text 🎂 Wishes and Symbols to Copy | LetrasHub",
+    metaDescription:
+      "\"Happy Birthday\" in fancy text, short wishes, messages for mom, your partner and friends, and birthday symbols ready to copy and paste into WhatsApp and Instagram.",
+    title: "Happy Birthday in fancy text: wishes, messages and symbols to copy",
+    excerpt:
+      "\"Happy Birthday\" in fancy fonts, short wishes, messages for family, your partner and friends, cake and balloon symbols, and profile names for your big day.",
+    published: "2026-11-25",
+    readMinutes: 6,
+    image: {
+      src: "/blog/feliz-cumpleanos.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Phone showing chat messages decorated with hearts and stars, surrounded by a birthday cake with candles, pink, purple and gold balloons, a cupcake and a gift on a purple and pink background",
+    },
+    intro:
+      "A \"Happy Birthday\" in fancy text stands out far more than a plain message. In this guide you'll find \"Happy Birthday\" in lots of styles, short decorated wishes, messages for your family, your partner and your friends, ideas for your own birthday and party symbols. Everything is ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok, any day of the year.",
+    sections: [
+      {
+        heading: "\"Happy Birthday\" in fancy text",
+        blocks: [
+          { type: "p", text: "Tap the style you like best, copy it and paste it anywhere:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold cursive", text: "𝓗𝓪𝓹𝓹𝔂 𝓑𝓲𝓻𝓽𝓱𝓭𝓪𝔂" },
+              { label: "Thin cursive", text: "ℋ𝒶𝓅𝓅𝓎 ℬ𝒾𝓇𝓉𝒽𝒹𝒶𝓎" },
+              { label: "Gothic", text: "𝕳𝖆𝖕𝖕𝖞 𝕭𝖎𝖗𝖙𝖍𝖉𝖆𝖞" },
+              { label: "Bold", text: "𝐇𝐚𝐩𝐩𝐲 𝐁𝐢𝐫𝐭𝐡𝐝𝐚𝐲" },
+              { label: "Bold sans", text: "𝗛𝗮𝗽𝗽𝘆 𝗕𝗶𝗿𝘁𝗵𝗱𝗮𝘆" },
+              { label: "Double-struck", text: "ℍ𝕒𝕡𝕡𝕪 𝔹𝕚𝕣𝕥𝕙𝕕𝕒𝕪" },
+              { label: "Typewriter", text: "𝙷𝚊𝚙𝚙𝚢 𝙱𝚒𝚛𝚝𝚑𝚍𝚊𝚢" },
+              { label: "Small caps", text: "ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ" },
+              { label: "Bubbles", text: "Ⓗⓐⓟⓟⓨ Ⓑⓘⓡⓣⓗⓓⓐⓨ" },
+              { label: "Full width", text: "Ｈａｐｐｙ　Ｂｉｒｔｈｄａｙ" },
+              { label: "Spaced capitals", text: "H A P P Y   B I R T H D A Y" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Want to write the birthday person's name in these styles too? Use our [fancy text generator](home).",
+          },
+        ],
+      },
+      {
+        heading: "Happy Birthday with frames and symbols",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "꧁ Happy Birthday ꧂",
+              "🎂✨ Happy Birthday! ✨🎂",
+              "★彡 Happy B-day 彡★",
+              "🎈 ˚₊‧ Happy Birthday ‧₊˚ 🎈",
+              "╰┈➤ It's your day 🎉",
+              "⋆｡°✩ Happy Birthday ✩°｡⋆",
+              "『 Happy Birthday 』🎁",
+              "🎉──── Cheers to you! ────🎉",
+              "꧁༺ 𝓗𝓪𝓹𝓹𝔂 𝓑-𝓭𝓪𝔂 ༻꧂",
+              "✧･ﾟ: *✧ Happy Birthday ✧*:･ﾟ✧",
+              "♡ HBD ♡ 🧁",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Short birthday wishes to copy",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎂 Here's to many more, and to me being there for all of them.",
+              "✨ Today the world celebrates the day you were born.",
+              "🎈 A year older, and just as amazing.",
+              "🎉 Happy trip around the sun. 🌞",
+              "🥳 Hope everything goes your way today.",
+              "🎁 You're the best gift of all.",
+              "🕯️ Make a wish… and may it come true.",
+              "💫 May this new year of life be your best one yet.",
+              "🍰 Today we count smiles, not calories.",
+              "🌟 Shine bright, it's your day.",
+              "🎂 Happy birthday to the most special person I know.",
+              "🥂 Cheers to you and to everything ahead.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Birthday messages for WhatsApp",
+        blocks: [
+          { type: "p", text: "Perfect for sending first thing in the morning or posting as your status with a photo:" },
+          {
+            type: "copy",
+            items: [
+              "꧁ 🎂 Happy Birthday! May your day be full of hugs and cake. 🎂 ꧂",
+              "✨ Wishing you a year full of health, love and adventures. Happy Birthday! ✨",
+              "🎈 Today I'm celebrating you. Happy B-day! 🎉",
+              "🥳 Up early so I could be the first to wish you a happy birthday!",
+              "🎁 May all your wishes come true, except the one about seeing less of me 😂",
+              "💛 Thanks for another year of friendship. Happy Birthday!",
+            ],
+          },
+          { type: "p", text: "To give your own name or status more style, see [WhatsApp fonts](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Birthday captions for Instagram",
+        blocks: [
+          { type: "p", text: "Use them as a caption or in your stories to celebrate someone:" },
+          {
+            type: "copy",
+            items: [
+              "𝓗𝓪𝓹𝓹𝔂 𝓫𝓲𝓻𝓽𝓱𝓭𝓪𝔂 to my favorite person ✨",
+              "🎂 Another trip around the sun together",
+              "⋆｡° Happy birthday, bestie °｡⋆",
+              "꧁ HBD ꧂ love you lots",
+              "🎈 Celebrating someone very special today",
+              "✨ Today is all about this person ✨",
+              "📸 Birthday memories 🎉",
+              "♡ 𝐇𝐚𝐩𝐩𝐲 𝐛𝐢𝐫𝐭𝐡𝐝𝐚𝐲, 𝐦𝐲 𝐥𝐨𝐯𝐞 ♡",
+            ],
+          },
+          {
+            type: "p",
+            text: "Want this look on your profile too? Read [how to use fancy fonts in your Instagram bio](blog:instagramBio).",
+          },
+        ],
+      },
+      {
+        heading: "Birthday messages for mom, dad and family",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "❤️ Happy birthday, Mom. Everything good in me, I owe to you.",
+              "👑 Happy birthday, Dad. Thanks for being my role model.",
+              "🏠 Happy birthday to the one who makes this family a home.",
+              "✨ To my brother/sister: thanks for putting up with me another year. Happy Birthday!",
+              "🎂 Grandma, here's to many more birthdays together.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Birthday messages for your partner",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "💕 Happy birthday, my love. Thank you for making my days brighter.",
+              "✨ Today I'm celebrating the day the person I love most was born.",
+              "🎂 My birthday wish is to keep celebrating yours.",
+              "❥ Another year together is the best gift for both of us.",
+              "🌙 Happy birthday to the one who makes me smile without even trying.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Birthday messages for friends",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎉 Happy birthday to my partner in crime.",
+              "😎 You're not getting older, you're becoming a limited edition. Happy Birthday!",
+              "🥂 To friends who become family. Happy B-day!",
+              "🎈 Today you're allowed to do anything. Well, almost 😂",
+              "✨ Thanks for existing and for all the laughs. Happy Birthday!",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Captions for your own birthday",
+        blocks: [
+          { type: "p", text: "For your status, your stories or your photo of the day:" },
+          {
+            type: "copy",
+            items: [
+              "🎂 It's my birthday and I'm celebrating in style.",
+              "✨ New year of life, same urge to shine.",
+              "🎈 Welcome to my birthday 🎉",
+              "🥳 It's my day: hugs and cake accepted.",
+              "💫 Thank you all for the birthday wishes. Love you.",
+              "꧁ 𝓑𝓲𝓻𝓽𝓱𝓭𝓪𝔂 𝓿𝓲𝓫𝓮𝓼 ꧂ 🎂",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Profile names for your birthday",
+        blocks: [
+          {
+            type: "p",
+            text: "Swap Ana for your own name and use it on WhatsApp, Instagram or TikTok on your big day:",
+          },
+          {
+            type: "copy",
+            items: ["🎂 Ana 🎂", "꧁Ana꧂ 🎈", "✨Ana's day✨", "🎉 Ana | B-day", "★彡Ana彡★ 🎁", "⋆｡°✩ Ana ✩°｡⋆ 🎂", "🥳 Ana ˚₊‧"],
+          },
+        ],
+      },
+      {
+        heading: "Birthday symbols to copy",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Party emojis", text: "🎂 🍰 🧁 🎈 🎉 🎊 🥳 🎁 🕯️ 🥂 🍾 ✨ 🌟 💫 ❤️ 💕 👑 🌸" },
+              { label: "Decorative symbols", text: "★ ☆ ✧ ✦ ✩ ⋆ ˚ ₊ ‧ ｡ ° ꧁ ꧂ ༺ ༻ 彡 『 』 ╰┈➤ ❥ ♡ ❀" },
+            ],
+          },
+          {
+            type: "note",
+            text: "💡 Tip: \"HBD\" is the popular short form of \"Happy Birthday\" in comments and captions. It also works great in fancy text: 𝓗𝓑𝓓 ✨",
+          },
+          { type: "p", text: "Find hundreds more in [symbol fonts](symbols)." },
+        ],
+      },
+      {
+        heading: "How to copy and paste this text",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Tap \"Copy\" on the wish or style you want (or long-press the text to select it).",
+              "Open WhatsApp, Instagram, Facebook or TikTok.",
+              "Paste the text into your message, status, story or caption.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a letter shows up as an empty box, don't worry: you didn't do anything wrong. We explain why in [why fancy text sometimes shows boxes](blog:squareBoxes).",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I write \"Happy Birthday\" in fancy text?",
+        a: "Copy one of the styles on this page or type your own text into the [LetrasHub generator](home). You'll see it in more than 200 styles ready to copy.",
+      },
+      {
+        q: "Can I write the person's name in fancy letters?",
+        a: "Yes. Type the name into the generator, copy the style you like and paste it next to any of the wishes on this page.",
+      },
+      {
+        q: "Does this text work on WhatsApp and Instagram?",
+        a: "Yes. These are Unicode characters, not fonts, so they work on WhatsApp, Instagram, Facebook, TikTok, X and most Android and iPhone apps.",
+      },
+      {
+        q: "What's the shortest birthday wish?",
+        a: "\"HBD! 🎂\" is as short as it gets, and \"Happy B-day! 🎉\" is a friendly option that looks good in any style.",
+      },
+    ],
+    outro: {
+      heading: "More fancy text to celebrate with",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Cursive text](cursive)",
+            "[Aesthetic fonts](aesthetic)",
+            "[Bubble text](bubble)",
+            "[WhatsApp fonts](whatsapp)",
+            "[Instagram fonts](instagram)",
+          ],
+        },
+        { type: "p", text: "Happy birthday from everyone at LetrasHub! 🎂" },
+      ],
+    },
+    related: ["instagramBio", "squareBoxes"],
+  },
   instagramBio: {
     metaTitle: "How to Use Fancy Fonts in Your Instagram Bio | LetrasHub",
     metaDescription:

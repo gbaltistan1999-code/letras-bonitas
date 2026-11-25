@@ -1,6 +1,303 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  birthday: {
+    metaTitle: "Feliz Aniversário com Letras Bonitas 🎂 Frases e Símbolos para Copiar | LetrasHub",
+    metaDescription:
+      "\"Feliz aniversário\" e \"Parabéns\" em letras bonitas, frases curtas, mensagens para mãe, namorado(a) e amigos, e símbolos de aniversário prontos para copiar e colar no WhatsApp e Instagram.",
+    title: "Feliz aniversário com letras bonitas: frases, mensagens e símbolos para copiar",
+    excerpt:
+      "\"Feliz aniversário\" e \"Parabéns\" em letras bonitas, frases curtas, mensagens para família, amor e amigos, símbolos de bolo e balões, e nomes de perfil para o seu dia.",
+    published: "2026-11-25",
+    readMinutes: 6,
+    image: {
+      src: "/blog/feliz-cumpleanos.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Celular com mensagens decoradas com corações e estrelas, cercado por um bolo de aniversário com velas, balões rosa, roxos e dourados, um cupcake e um presente sobre um fundo roxo e rosa",
+    },
+    intro:
+      "Um \"feliz aniversário\" com letras bonitas chama muito mais atenção do que uma mensagem comum. Neste guia você encontra \"Feliz aniversário\" e \"Parabéns\" em vários estilos, frases curtas decoradas, mensagens para a família, o seu amor e os amigos, ideias para o seu próprio aniversário e símbolos de festa. Tudo pronto para copiar e colar no WhatsApp, Instagram, Facebook e TikTok, em qualquer dia do ano.",
+    sections: [
+      {
+        heading: "\"Feliz aniversário\" em letras bonitas",
+        blocks: [
+          { type: "p", text: "Toque no estilo que você mais gostar, copie e cole onde quiser:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓪𝓷𝓲𝓿𝓮𝓻𝓼𝓪́𝓻𝓲𝓸" },
+              { label: "Cursiva fina", text: "ℱℯ𝓁𝒾𝓏 𝒶𝓃𝒾𝓋ℯ𝓇𝓈𝒶́𝓇𝒾ℴ" },
+              { label: "Gótica", text: "𝕱𝖊𝖑𝖎𝖟 𝖆𝖓𝖎𝖛𝖊𝖗𝖘𝖆́𝖗𝖎𝖔" },
+              { label: "Negrito", text: "𝐅𝐞𝐥𝐢𝐳 𝐚𝐧𝐢𝐯𝐞𝐫𝐬𝐚́𝐫𝐢𝐨" },
+              { label: "Negrito sem serifa", text: "𝗙𝗲𝗹𝗶𝘇 𝗮𝗻𝗶𝘃𝗲𝗿𝘀𝗮́𝗿𝗶𝗼" },
+              { label: "Traço duplo", text: "𝔽𝕖𝕝𝕚𝕫 𝕒𝕟𝕚𝕧𝕖𝕣𝕤𝕒́𝕣𝕚𝕠" },
+              { label: "Máquina de escrever", text: "𝙵𝚎𝚕𝚒𝚣 𝚊𝚗𝚒𝚟𝚎𝚛𝚜𝚊́𝚛𝚒𝚘" },
+              { label: "Pequenas", text: "ꜰᴇʟɪᴢ ᴀɴɪᴠᴇʀꜱᴀ́ʀɪᴏ" },
+              { label: "Bolhas", text: "Ⓕⓔⓛⓘⓩ ⓐⓝⓘⓥⓔⓡⓢⓐ́ⓡⓘⓞ" },
+              { label: "Maiúsculas espaçadas", text: "F E L I Z   A N I V E R S Á R I O" },
+            ],
+          },
+          {
+            type: "note",
+            text: "💡 Por que o acento parece um pouco diferente? As letras decoradas Unicode não têm \"á\" ou \"é\" próprios, então criamos o acento com um caractere combinado (a + ◌́). Na maioria dos celulares fica perfeito. Se aparecer um quadradinho em algum aparelho, use a versão em maiúsculas espaçadas.",
+          },
+          {
+            type: "p",
+            text: "Quer escrever o nome do aniversariante com esses estilos? Use o nosso [gerador de letras bonitas](home).",
+          },
+        ],
+      },
+      {
+        heading: "\"Parabéns\" em letras bonitas",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓟𝓪𝓻𝓪𝓫𝓮́𝓷𝓼" },
+              { label: "Gótica", text: "𝕻𝖆𝖗𝖆𝖇𝖊́𝖓𝖘" },
+              { label: "Negrito", text: "𝐏𝐚𝐫𝐚𝐛𝐞́𝐧𝐬" },
+              { label: "Traço duplo", text: "ℙ𝕒𝕣𝕒𝕓𝕖́𝕟𝕤" },
+              { label: "Pequenas", text: "ᴘᴀʀᴀʙᴇ́ɴꜱ" },
+              { label: "Bolhas", text: "Ⓟⓐⓡⓐⓑⓔ́ⓝⓢ" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Feliz aniversário com molduras e símbolos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "꧁ Feliz aniversário ꧂",
+              "🎂✨ Parabéns! ✨🎂",
+              "★彡 Feliz niver 彡★",
+              "🎈 ˚₊‧ Feliz aniversário ‧₊˚ 🎈",
+              "╰┈➤ Hoje é o seu dia 🎉",
+              "⋆｡°✩ Feliz niver ✩°｡⋆",
+              "『 Parabéns pra você 』🎁",
+              "🎉──── Parabéns! ────🎉",
+              "꧁༺ 𝓕𝓮𝓵𝓲𝔃 𝓷𝓲𝓿𝓮𝓻 ༻꧂",
+              "✧･ﾟ: *✧ Feliz aniversário ✧*:･ﾟ✧",
+              "♡ Feliz niver ♡ 🧁",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases curtas de aniversário para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎂 Muitos anos de vida, e que eu esteja aqui para comemorar todos.",
+              "✨ Hoje o mundo comemora que você nasceu.",
+              "🎈 Um ano mais velho, mas incrível como sempre.",
+              "🎉 Feliz volta ao sol. 🌞",
+              "🥳 Que hoje tudo dê certo para você.",
+              "🎁 O melhor presente é você.",
+              "🕯️ Faça um pedido… e que ele se realize.",
+              "💫 Que esse novo ano de vida seja o seu melhor ano.",
+              "🍰 Hoje não se contam calorias, se contam sorrisos.",
+              "🌟 Brilha, que hoje o dia é seu.",
+              "🎂 Parabéns para a pessoa mais especial que eu conheço.",
+              "🥂 Um brinde a você e a tudo o que está por vir.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de aniversário para WhatsApp",
+        blocks: [
+          { type: "p", text: "Perfeitas para mandar logo cedo ou para colocar no seu status com uma foto:" },
+          {
+            type: "copy",
+            items: [
+              "꧁ 🎂 Feliz aniversário! Que hoje não faltem abraços e bolo. 🎂 ꧂",
+              "✨ Desejo um ano cheio de saúde, amor e muitas aventuras. Parabéns! ✨",
+              "🎈 Hoje eu comemoro que você existe. Feliz niver! 🎉",
+              "🥳 Cheguei cedo para ser o primeiro a te dar parabéns!",
+              "🎁 Que todos os seus desejos se realizem, menos o de parar de me ver 😂",
+              "💛 Obrigado por mais um ano de amizade. Feliz aniversário!",
+            ],
+          },
+          { type: "p", text: "Para deixar o seu nome ou status com mais estilo, veja [letras para WhatsApp](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Frases de aniversário para Instagram",
+        blocks: [
+          { type: "p", text: "Use como legenda ou nos stories para dar parabéns a alguém:" },
+          {
+            type: "copy",
+            items: [
+              "𝓗𝓪𝓹𝓹𝔂 𝓫𝓲𝓻𝓽𝓱𝓭𝓪𝔂 para a minha pessoa favorita ✨",
+              "🎂 Mais uma volta ao sol ao seu lado",
+              "⋆｡° Feliz niver, migx °｡⋆",
+              "꧁ Feliz aniversário ꧂ te amo muito",
+              "🎈 Niver de alguém muito especial",
+              "✨ Hoje é dia de comemorar essa pessoa ✨",
+              "📸 Fotos para lembrar desse dia 🎉",
+              "♡ 𝐏𝐚𝐫𝐚𝐛𝐞́𝐧𝐬, 𝐦𝐞𝐮 𝐚𝐦𝐨𝐫 ♡",
+            ],
+          },
+          {
+            type: "p",
+            text: "Quer levar esse estilo para o seu perfil? Leia [como usar letras bonitas na bio do Instagram](blog:instagramBio).",
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de aniversário para mãe, pai e família",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "❤️ Feliz aniversário, mãe. Tudo de bom que eu tenho eu devo a você.",
+              "👑 Parabéns, pai. Obrigado por ser o meu exemplo.",
+              "🏠 Feliz aniversário para quem faz desta família um lar.",
+              "✨ Irmão/irmã: obrigado por me aguentar mais um ano. Parabéns!",
+              "🎂 Vó, muitos anos de vida, e que a gente continue comemorando junto.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de aniversário para o seu amor",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "💕 Feliz aniversário, amor. Obrigado por deixar os meus dias mais bonitos.",
+              "✨ Hoje eu comemoro o dia em que nasceu a pessoa que eu mais amo.",
+              "🎂 O meu pedido de aniversário é continuar comemorando os seus.",
+              "❥ Mais um ano juntos é o melhor presente para nós dois.",
+              "🌙 Feliz niver para quem me faz sorrir sem nem tentar.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de aniversário para amigos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎉 Feliz aniversário para o meu parceiro(a) de todas as loucuras.",
+              "😎 Você não envelhece, vira edição limitada. Parabéns!",
+              "🥂 Aos amigos que viram família. Feliz niver!",
+              "🎈 Hoje você pode tudo. Quer dizer, quase tudo 😂",
+              "✨ Obrigado por existir e pelas risadas. Feliz aniversário!",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases para o seu próprio aniversário",
+        blocks: [
+          { type: "p", text: "Para o seu status, stories ou a foto do dia:" },
+          {
+            type: "copy",
+            items: [
+              "🎂 Hoje é o meu aniversário e eu vou comemorar em grande estilo.",
+              "✨ Novo ano de vida, a mesma vontade de brilhar.",
+              "🎈 Bem-vindos ao meu niver 🎉",
+              "🥳 Hoje é o meu dia: aceito abraços e bolo.",
+              "💫 Obrigado a todos pelas mensagens. Amo vocês.",
+              "꧁ 𝓜𝓮𝓾 𝓭𝓲𝓪 ꧂ 🎂",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nomes de perfil para o seu aniversário",
+        blocks: [
+          {
+            type: "p",
+            text: "Troque Ana pelo seu nome e use no WhatsApp, Instagram ou TikTok no seu dia:",
+          },
+          {
+            type: "copy",
+            items: ["🎂 Ana 🎂", "꧁Ana꧂ 🎈", "✨Ana's day✨", "🎉 Ana | niver", "★彡Ana彡★ 🎁", "⋆｡°✩ Ana ✩°｡⋆ 🎂", "🥳 Ana ˚₊‧"],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos de aniversário para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Emojis de festa", text: "🎂 🍰 🧁 🎈 🎉 🎊 🥳 🎁 🕯️ 🥂 🍾 ✨ 🌟 💫 ❤️ 💕 👑 🌸" },
+              { label: "Símbolos decorativos", text: "★ ☆ ✧ ✦ ✩ ⋆ ˚ ₊ ‧ ｡ ° ꧁ ꧂ ༺ ༻ 彡 『 』 ╰┈➤ ❥ ♡ ❀" },
+            ],
+          },
+          {
+            type: "note",
+            text: "🎶 Curiosidade: no Brasil, depois do \"Parabéns pra você\", muita gente ainda grita \"É pique, é pique! É hora, é hora! Rá-tim-bum!\". Coloque 🎶 na sua mensagem e ela vai ficar ainda mais animada.",
+          },
+          { type: "p", text: "Encontre centenas de símbolos em [letras com símbolos](symbols)." },
+        ],
+      },
+      {
+        heading: "Como copiar e colar essas letras",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Toque em \"Copiar\" na frase ou no estilo que quiser (ou segure o texto para selecioná-lo).",
+              "Abra o WhatsApp, Instagram, Facebook ou TikTok.",
+              "Cole o texto na sua mensagem, status, stories ou legenda.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Se alguma letra aparecer como um quadradinho vazio, não se preocupe: o erro não é seu. Explicamos por que isso acontece em [por que algumas letras aparecem como quadradinhos](blog:squareBoxes).",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Como escrevo \"Feliz aniversário\" com letras bonitas?",
+        a: "Copie um dos estilos desta página ou escreva o seu próprio texto no [gerador do LetrasHub](home). Você verá a sua frase em mais de 200 estilos para copiar.",
+      },
+      {
+        q: "Posso colocar o nome da pessoa com letras bonitas?",
+        a: "Sim. Digite o nome no gerador, copie o estilo que preferir e cole junto com qualquer uma das frases desta página.",
+      },
+      {
+        q: "Essas letras funcionam no WhatsApp e no Instagram?",
+        a: "Sim. São caracteres Unicode, não fontes, então funcionam no WhatsApp, Instagram, Facebook, TikTok, X e na maioria dos apps de Android e iPhone.",
+      },
+      {
+        q: "Por que o acento de \"aniversário\" parece diferente?",
+        a: "As letras decoradas Unicode não têm letras acentuadas próprias, então o acento é colocado por cima com um caractere combinado. Fica bem em quase todos os aparelhos; se falhar, use letras normais na letra acentuada.",
+      },
+      {
+        q: "Qual é a mensagem de aniversário mais curta?",
+        a: "\"Feliz niver! 🎂\" é curta, carinhosa e fica bem em qualquer estilo de letra.",
+      },
+    ],
+    outro: {
+      heading: "Mais letras bonitas para comemorar",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Letras cursivas](cursive)",
+            "[Letras aesthetic](aesthetic)",
+            "[Letras em bolha](bubble)",
+            "[Letras para WhatsApp](whatsapp)",
+            "[Letras para Instagram](instagram)",
+          ],
+        },
+        { type: "p", text: "Muitos anos de vida, de toda a equipe do LetrasHub! 🎂" },
+      ],
+    },
+    related: ["instagramBio", "squareBoxes"],
+  },
   instagramBio: {
     metaTitle: "Como Colocar Letras Bonitas na Bio do Instagram | LetrasHub",
     metaDescription:

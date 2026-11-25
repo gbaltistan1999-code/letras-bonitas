@@ -1,6 +1,289 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  birthday: {
+    metaTitle: "Feliz Cumpleaños con Letras Bonitas 🎂 Frases y Símbolos para Copiar | LetrasHub",
+    metaDescription:
+      "\"Feliz cumpleaños\" en letras bonitas, frases cortas, mensajes para mamá, tu pareja y tus amigos, y símbolos de cumpleaños listos para copiar y pegar en WhatsApp e Instagram.",
+    title: "Feliz cumpleaños con letras bonitas: frases, mensajes y símbolos para copiar",
+    excerpt:
+      "\"Feliz cumpleaños\" en letras bonitas, frases cortas, mensajes para familia, pareja y amigos, símbolos de pastel y globos, y nombres de perfil para tu día.",
+    published: "2026-11-25",
+    readMinutes: 6,
+    image: {
+      src: "/blog/feliz-cumpleanos.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Móvil con mensajes decorados con corazones y estrellas, rodeado de un pastel de cumpleaños con velas, globos rosas, morados y dorados, un cupcake y un regalo sobre un fondo morado y rosa",
+    },
+    intro:
+      "Un \"feliz cumpleaños\" con letras bonitas se nota mucho más que un mensaje normal. En esta guía tienes \"Feliz cumpleaños\" escrito en varios estilos, frases cortas decoradas, mensajes para tu familia, tu pareja y tus amigos, ideas para tu propio cumpleaños y símbolos de fiesta. Todo está listo para copiar y pegar en WhatsApp, Instagram, Facebook y TikTok, cualquier día del año.",
+    sections: [
+      {
+        heading: "\"Feliz cumpleaños\" en letras bonitas",
+        blocks: [
+          { type: "p", text: "Toca el estilo que más te guste, cópialo y pégalo donde quieras:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓬𝓾𝓶𝓹𝓵𝓮𝓪𝓷̃𝓸𝓼" },
+              { label: "Cursiva fina", text: "ℱℯ𝓁𝒾𝓏 𝒸𝓊𝓂𝓅𝓁ℯ𝒶𝓃̃ℴ𝓈" },
+              { label: "Gótica", text: "𝕱𝖊𝖑𝖎𝖟 𝖈𝖚𝖒𝖕𝖑𝖊𝖆𝖓̃𝖔𝖘" },
+              { label: "Negrita", text: "𝐅𝐞𝐥𝐢𝐳 𝐜𝐮𝐦𝐩𝐥𝐞𝐚𝐧̃𝐨𝐬" },
+              { label: "Negrita sin serifa", text: "𝗙𝗲𝗹𝗶𝘇 𝗰𝘂𝗺𝗽𝗹𝗲𝗮𝗻̃𝗼𝘀" },
+              { label: "Doble trazo", text: "𝔽𝕖𝕝𝕚𝕫 𝕔𝕦𝕞𝕡𝕝𝕖𝕒𝕟̃𝕠𝕤" },
+              { label: "Máquina de escribir", text: "𝙵𝚎𝚕𝚒𝚣 𝚌𝚞𝚖𝚙𝚕𝚎𝚊𝚗̃𝚘𝚜" },
+              { label: "Pequeñas", text: "ꜰᴇʟɪᴢ ᴄᴜᴍᴘʟᴇᴀɴ̃ᴏꜱ" },
+              { label: "Burbujas", text: "Ⓕⓔⓛⓘⓩ ⓒⓤⓜⓟⓛⓔⓐⓝ̃ⓞⓢ" },
+              { label: "Mayúsculas espaciadas", text: "F E L I Z   C U M P L E A Ñ O S" },
+              { label: "Felicidades en cursiva", text: "𝓕𝓮𝓵𝓲𝓬𝓲𝓭𝓪𝓭𝓮𝓼" },
+            ],
+          },
+          {
+            type: "note",
+            text: "💡 ¿Por qué la ñ se ve un poco distinta? Las letras decoradas Unicode no tienen una «ñ» propia, así que la creamos con una n más una tilde combinada (n + ◌̃). En casi todos los móviles se ve perfecta. Si en algún dispositivo ves un cuadrito, usa «𝓕𝓮𝓵𝓲𝓬𝓲𝓭𝓪𝓭𝓮𝓼» o la versión en mayúsculas espaciadas.",
+          },
+          {
+            type: "p",
+            text: "¿Quieres escribir el nombre del cumpleañero con estos estilos? Usa nuestro [generador de letras bonitas](home).",
+          },
+        ],
+      },
+      {
+        heading: "Feliz cumpleaños con marcos y símbolos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "꧁ Feliz cumpleaños ꧂",
+              "🎂✨ ¡Feliz cumpleaños! ✨🎂",
+              "★彡 Feliz cumple 彡★",
+              "🎈 ˚₊‧ Feliz cumpleaños ‧₊˚ 🎈",
+              "╰┈➤ Hoy es tu día 🎉",
+              "⋆｡°✩ Feliz cumple ✩°｡⋆",
+              "『 Feliz cumpleaños 』🎁",
+              "🎉──── ¡Felicidades! ────🎉",
+              "꧁༺ 𝓕𝓮𝓵𝓲𝔃 𝓬𝓾𝓶𝓹𝓵𝓮 ༻꧂",
+              "✧･ﾟ: *✧ Feliz cumpleaños ✧*:･ﾟ✧",
+              "♡ Feliz cumple ♡ 🧁",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases cortas de cumpleaños para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎂 Que cumplas muchos más, y que yo esté para verlos.",
+              "✨ Hoy el mundo celebra que naciste.",
+              "🎈 Un año más viejo, pero igual de increíble.",
+              "🎉 Feliz vuelta al sol. 🌞",
+              "🥳 Que hoy todo te salga bonito.",
+              "🎁 El mejor regalo eres tú.",
+              "🕯️ Pide un deseo… y que se cumpla.",
+              "💫 Que este nuevo año de vida sea tu mejor año.",
+              "🍰 Hoy no se cuentan las calorías, se cuentan las sonrisas.",
+              "🌟 Brilla, que hoy es tu día.",
+              "🎂 Feliz cumple a la persona más especial que conozco.",
+              "🥂 Salud por ti y por todo lo que viene.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensajes de cumpleaños para WhatsApp",
+        blocks: [
+          { type: "p", text: "Son perfectos para enviar a primera hora o para ponerlos en tu estado con su foto:" },
+          {
+            type: "copy",
+            items: [
+              "꧁ 🎂 ¡Feliz cumpleaños! Que hoy te llenen de abrazos y pastel. 🎂 ꧂",
+              "✨ Te deseo un año lleno de salud, amor y muchas aventuras. ¡Felicidades! ✨",
+              "🎈 Hoy celebro que existes. ¡Feliz cumple! 🎉",
+              "🥳 Llegué temprano para ser el primero en felicitarte. ¡Feliz cumpleaños!",
+              "🎁 Que se cumplan todos tus deseos, menos el de dejar de vernos 😂",
+              "💛 Gracias por un año más de amistad. ¡Feliz día!",
+            ],
+          },
+          { type: "p", text: "Para darle más estilo a tu nombre o tu estado, visita [letras para WhatsApp](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Frases de cumpleaños para Instagram",
+        blocks: [
+          { type: "p", text: "Úsalas como pie de foto o en tus historias para felicitar a alguien:" },
+          {
+            type: "copy",
+            items: [
+              "𝓗𝓪𝓹𝓹𝔂 𝓫𝓲𝓻𝓽𝓱𝓭𝓪𝔂 a mi persona favorita ✨",
+              "🎂 Otra vuelta al sol a tu lado",
+              "⋆｡° Feliz cumple, bestie °｡⋆",
+              "꧁ Feliz cumpleaños ꧂ te quiero mucho",
+              "🎈 Cumple de alguien muy especial",
+              "✨ Hoy se celebra a esta persona ✨",
+              "📸 Fotos para recordar este día 🎉",
+              "♡ 𝐅𝐞𝐥𝐢𝐳 𝐜𝐮𝐦𝐩𝐥𝐞, 𝐦𝐢 𝐚𝐦𝐨𝐫 ♡",
+            ],
+          },
+          {
+            type: "p",
+            text: "¿Quieres llevar este estilo a tu perfil? Lee [cómo poner letras bonitas en tu biografía de Instagram](blog:instagramBio).",
+          },
+        ],
+      },
+      {
+        heading: "Mensajes de cumpleaños para mamá, papá y la familia",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "❤️ Feliz cumpleaños, mamá. Todo lo bueno que tengo te lo debo a ti.",
+              "👑 Feliz cumple, papá. Gracias por ser mi ejemplo.",
+              "🏠 Feliz cumpleaños a quien hace que esta familia sea un hogar.",
+              "✨ Hermano/a: gracias por aguantarme un año más. ¡Felicidades!",
+              "🎂 Abuela, que cumplas muchos más y que sigamos celebrando juntos.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensajes de cumpleaños para tu pareja",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "💕 Feliz cumpleaños, amor. Gracias por hacer mis días más bonitos.",
+              "✨ Hoy celebro el día en que nació la persona que más quiero.",
+              "🎂 Mi deseo de cumpleaños es seguir celebrando los tuyos.",
+              "❥ Un año más contigo es el mejor regalo para los dos.",
+              "🌙 Feliz cumple a quien me hace sonreír sin intentarlo.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensajes de cumpleaños para amigos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎉 Feliz cumpleaños a mi cómplice de todas las locuras.",
+              "😎 No envejeces, te vuelves edición limitada. ¡Felicidades!",
+              "🥂 Por los amigos que se vuelven familia. ¡Feliz cumple!",
+              "🎈 Hoy tienes permiso para todo. Bueno, casi todo 😂",
+              "✨ Gracias por existir y por las risas. ¡Feliz cumpleaños!",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases para tu propio cumpleaños",
+        blocks: [
+          { type: "p", text: "Para tu estado, tu historia o tu foto del día:" },
+          {
+            type: "copy",
+            items: [
+              "🎂 Hoy cumplo años y lo celebro a lo grande.",
+              "✨ Nuevo año de vida, mismas ganas de brillar.",
+              "🎈 Bienvenidos a mi cumple 🎉",
+              "🥳 Hoy es mi día, se aceptan abrazos y pastel.",
+              "💫 Gracias a todos por las felicitaciones. Los quiero.",
+              "꧁ 𝓜𝓲 𝓭𝓲́𝓪 ꧂ 🎂",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nombres de perfil para tu cumpleaños",
+        blocks: [
+          {
+            type: "p",
+            text: "Pon tu nombre en lugar de Ana y úsalo en WhatsApp, Instagram o TikTok durante tu día:",
+          },
+          {
+            type: "copy",
+            items: ["🎂 Ana 🎂", "꧁Ana꧂ 🎈", "✨Ana's day✨", "🎉 Ana | cumple", "★彡Ana彡★ 🎁", "⋆｡°✩ Ana ✩°｡⋆ 🎂", "🥳 Ana ˚₊‧"],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos de cumpleaños para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Emojis de fiesta", text: "🎂 🍰 🧁 🎈 🎉 🎊 🥳 🎁 🕯️ 🥂 🍾 ✨ 🌟 💫 ❤️ 💕 👑 🌸" },
+              { label: "Símbolos decorativos", text: "★ ☆ ✧ ✦ ✩ ⋆ ˚ ₊ ‧ ｡ ° ꧁ ꧂ ༺ ༻ 彡 『 』 ╰┈➤ ❥ ♡ ❀" },
+            ],
+          },
+          {
+            type: "note",
+            text: "🎶 Dato: en México se despierta al cumpleañero cantando «Las Mañanitas», y en muchos otros países se canta «Cumpleaños feliz». Añade 🎶 a tu mensaje y quedará todavía más festivo.",
+          },
+          { type: "p", text: "Encuentra cientos de símbolos más en [letras con símbolos](symbols)." },
+        ],
+      },
+      {
+        heading: "Cómo copiar y pegar estas letras",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Toca «Copiar» en la frase o el estilo que quieras (o mantén pulsado el texto para seleccionarlo).",
+              "Abre WhatsApp, Instagram, Facebook o TikTok.",
+              "Pega el texto en tu mensaje, tu estado, tu historia o tu pie de foto.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Si alguna letra aparece como un cuadrito vacío, no te preocupes: no es un error tuyo. Te explicamos por qué pasa en [por qué algunas letras se ven como cuadritos](blog:squareBoxes).",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Cómo escribo \"Feliz cumpleaños\" con letras bonitas?",
+        a: "Copia uno de los estilos de esta página o escribe tu propio texto en el [generador de LetrasHub](home). Verás tu frase en más de 200 estilos para copiar.",
+      },
+      {
+        q: "¿Puedo poner el nombre de la persona con letras bonitas?",
+        a: "Sí. Escribe el nombre en el generador, copia el estilo que te guste y pégalo junto a cualquiera de las frases de esta página.",
+      },
+      {
+        q: "¿Estas letras funcionan en WhatsApp e Instagram?",
+        a: "Sí. Son caracteres Unicode, no fuentes, así que funcionan en WhatsApp, Instagram, Facebook, TikTok, X y la mayoría de apps de Android e iPhone.",
+      },
+      {
+        q: "¿Por qué la ñ de \"cumpleaños\" se ve distinta?",
+        a: "Las letras decoradas Unicode no tienen ñ propia, así que se escribe con una n y una tilde encima. Se ve bien en casi todos los dispositivos; si falla, usa «Felicidades», que no lleva ñ.",
+      },
+      {
+        q: "¿Cuál es la felicitación de cumpleaños más corta?",
+        a: "«¡Feliz cumple! 🎂» es corta, cariñosa y queda bien en cualquier estilo de letra.",
+      },
+    ],
+    outro: {
+      heading: "Más letras bonitas para celebrar",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Feliz Año Nuevo 2027 con letras bonitas](blog:newYear2027)",
+            "[Letras cursivas](cursive)",
+            "[Letras aesthetic](aesthetic)",
+            "[Letras en burbuja](bubble)",
+            "[Letras para WhatsApp](whatsapp)",
+            "[Letras para Instagram](instagram)",
+          ],
+        },
+        { type: "p", text: "¡Que tengas muchos cumpleaños felices, de parte de todo el equipo de LetrasHub! 🎂" },
+      ],
+    },
+    related: ["newYear2027", "instagramBio"],
+  },
   newYear2027: {
     metaTitle: "Feliz Año Nuevo 2027 con Letras Bonitas: Frases y Símbolos para Copiar | LetrasHub",
     metaDescription:
