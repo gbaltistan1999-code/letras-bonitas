@@ -284,6 +284,12 @@ const posts: BlogPosts = {
       "\"Happy New Year 2027\" in fancy fonts, short wishes, messages for family, your partner and friends, party symbols and profile names ready to copy.",
     published: "2026-11-25",
     readMinutes: 6,
+    image: {
+      src: "/blog/happy-new-year-2027.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Phone showing chat messages decorated with hearts and stars, between fireworks, a clock striking midnight and two champagne glasses clinking on a purple and pink background",
+    },
     intro:
       "The year is almost over and it's time to send your wishes to everyone. In this guide you'll find \"Happy New Year 2027\" in fancy text, short decorated wishes, messages for your family, your partner and your friends, party symbols and stylish profile names. Everything is ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok. Still sending December greetings? See our guide to [Merry Christmas in fancy text](blog:christmas) too.",
     sections: [

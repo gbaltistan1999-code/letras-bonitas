@@ -307,6 +307,12 @@ const posts: BlogPosts = {
       "\"Feliz Ano Novo 2027\" em letras bonitas, frases curtas, mensagens para família, amor e amigos, símbolos de festa e nomes de perfil prontos para copiar.",
     published: "2026-11-25",
     readMinutes: 6,
+    image: {
+      src: "/blog/happy-new-year-2027.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Celular com mensagens decoradas com corações e estrelas, entre fogos de artifício, um relógio marcando meia-noite e duas taças de champanhe brindando sobre um fundo roxo e rosa",
+    },
     intro:
       "O ano está acabando e chegou a hora de mandar mensagem para todo mundo. Neste guia você encontra \"Feliz Ano Novo 2027\" escrito em letras bonitas, frases curtas decoradas, mensagens para a família, o seu amor e os amigos, símbolos de festa e nomes de perfil com estilo. Tudo pronto para copiar e colar no WhatsApp, Instagram, Facebook e TikTok. Ainda está nas mensagens de dezembro? Veja também o nosso guia de [Feliz Natal com letras bonitas](blog:christmas).",
     sections: [
