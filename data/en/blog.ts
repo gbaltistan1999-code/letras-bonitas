@@ -275,6 +275,259 @@ const posts: BlogPosts = {
     },
     related: ["instagramBio", "squareBoxes"],
   },
+  newYear2027: {
+    metaTitle: "Happy New Year 2027 in Fancy Text: Wishes and Symbols to Copy | LetrasHub",
+    metaDescription:
+      "\"Happy New Year 2027\" in fancy text, short decorated wishes, symbols and profile names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok.",
+    title: "Happy New Year 2027 in fancy text: wishes and symbols to copy",
+    excerpt:
+      "\"Happy New Year 2027\" in fancy fonts, short wishes, messages for family, your partner and friends, party symbols and profile names ready to copy.",
+    published: "2026-11-25",
+    readMinutes: 6,
+    intro:
+      "The year is almost over and it's time to send your wishes to everyone. In this guide you'll find \"Happy New Year 2027\" in fancy text, short decorated wishes, messages for your family, your partner and your friends, party symbols and stylish profile names. Everything is ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok. Still sending December greetings? See our guide to [Merry Christmas in fancy text](blog:christmas) too.",
+    sections: [
+      {
+        heading: "\"Happy New Year 2027\" in fancy text",
+        blocks: [
+          { type: "p", text: "Tap the style you like best, copy it and paste it anywhere:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold cursive", text: "𝓗𝓪𝓹𝓹𝔂 𝓝𝓮𝔀 𝓨𝓮𝓪𝓻 2027" },
+              { label: "Gothic", text: "𝕳𝖆𝖕𝖕𝖞 𝕹𝖊𝖜 𝖄𝖊𝖆𝖗 2027" },
+              { label: "Bold", text: "𝐇𝐚𝐩𝐩𝐲 𝐍𝐞𝐰 𝐘𝐞𝐚𝐫 𝟐𝟎𝟐𝟕" },
+              { label: "Bold sans", text: "𝗛𝗮𝗽𝗽𝘆 𝗡𝗲𝘄 𝗬𝗲𝗮𝗿 𝟮𝟬𝟮𝟳" },
+              { label: "Double-struck", text: "ℍ𝕒𝕡𝕡𝕪 ℕ𝕖𝕨 𝕐𝕖𝕒𝕣 𝟚𝟘𝟚𝟟" },
+              { label: "Typewriter", text: "𝙷𝚊𝚙𝚙𝚢 𝙽𝚎𝚠 𝚈𝚎𝚊𝚛 𝟸𝟶𝟸𝟽" },
+              { label: "Small caps", text: "ʜᴀᴘᴘʏ ɴᴇᴡ ʏᴇᴀʀ 2027" },
+              { label: "Bubbles", text: "Ⓗⓐⓟⓟⓨ Ⓝⓔⓦ Ⓨⓔⓐⓡ ②⓪②⑦" },
+              { label: "Full width", text: "Ｈａｐｐｙ　Ｎｅｗ　Ｙｅａｒ　２０２７" },
+              { label: "Spaced capitals", text: "H A P P Y   N E W   Y E A R   2 0 2 7" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Want to write your own message in these styles? Use our [fancy text generator](home).",
+          },
+        ],
+      },
+      {
+        heading: "Happy New Year with frames and symbols",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "꧁ Happy New Year 2027 ꧂",
+              "✨🎆 Happy 2027! 🎆✨",
+              "★彡 Happy New Year 彡★",
+              "🥂 ˚₊‧ Happy 2027 ‧₊˚ 🥂",
+              "╰┈➤ Welcome, 2027 🎉",
+              "⋆｡°✩ Happy New Year ✩°｡⋆",
+              "『 Hello, 2027 』✨",
+              "🎇──── Happy 2027 ────🎇",
+              "꧁༺ 𝓗𝓪𝓹𝓹𝔂 2027 ༻꧂",
+              "✧･ﾟ: *✧ New Year ✧*:･ﾟ✧",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Short New Year wishes to copy",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "✨ New year, new goals, same drive to shine.",
+              "🥂 Here's to a 2027 full of good things.",
+              "🎆 May this year bring everything we've dreamed of.",
+              "⏳ 3… 2… 1… Happy 2027! 🎉",
+              "🌟 Closing chapters, opening doors.",
+              "💫 365 new chances start today.",
+              "🍾 Goodbye 2026, thanks for everything. Hello 2027.",
+              "✨ This year is ours.",
+              "🎇 May tonight's joy last all year long.",
+              "🕛 One wish at midnight: that you're happy.",
+              "🌙 The best is yet to come. Happy New Year.",
+              "🎉 Less drama, more party. Happy 2027!",
+              "💛 Thanks for being part of my 2026. I want you in my 2027.",
+              "✨ Page 1 of 365. Make it a great story.",
+              "🥂 Cheers to the people here and to what's ahead.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "New Year wishes for WhatsApp",
+        blocks: [
+          { type: "p", text: "Perfect for your status or for sending to your contacts at midnight:" },
+          {
+            type: "copy",
+            items: [
+              "꧁ 🎆 Happy New Year 2027! May this year treat you kindly. 🎆 ꧂",
+              "✨ Wishing you a 2027 full of health, love and lots of luck. ✨",
+              "🥂 May all your wishes come true this year. Happy 2027!",
+              "⏳ Just a few hours until 2027… get ready for the best! 🎉",
+              "🎇 Thanks for another year of friendship. Happy New Year!",
+              "💫 New year, same family, closer than ever. ❤️",
+            ],
+          },
+          { type: "p", text: "To give your name or status more style, see [WhatsApp fonts](whatsapp)." },
+        ],
+      },
+      {
+        heading: "New Year captions for Instagram",
+        blocks: [
+          { type: "p", text: "Use them as captions, in your stories or in your bio:" },
+          {
+            type: "copy",
+            items: [
+              "𝓗𝓮𝓵𝓵𝓸 2027 ✨",
+              "New year, same vibe ✧",
+              "2027: 𝐠𝐥𝐨𝐰-𝐮𝐩 𝐦𝐨𝐝𝐞 𝐨𝐧 💫",
+              "✨ New chapter, same main character ✨",
+              "🥂 Cheers to 2027",
+              "⋆｡° The best is on its way °｡⋆",
+              "꧁ 2027 ꧂ era of beautiful things",
+              "🎆 Last photo of 2026 📸",
+            ],
+          },
+          {
+            type: "p",
+            text: "Not sure how to add them to your profile? Read [how to use fancy fonts in your Instagram bio](blog:instagramBio).",
+          },
+        ],
+      },
+      {
+        heading: "New Year messages for family",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "❤️ Thank you, family, for always being there. Happy New Year 2027!",
+              "🏠 May 2027 never lack health, togetherness and love.",
+              "✨ The best part of every year is celebrating it with you.",
+              "🥂 Mom, Dad: thank you for everything. Happy 2027!",
+              "🎆 May the table stay full this year, and our hearts too.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "New Year messages for your partner",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "💕 I want to start 2027 the same way I ended 2026: with you.",
+              "✨ My wish for this year already came true: it's you.",
+              "🥂 Another year by your side. Happy 2027, my love.",
+              "❥ 365 more days to love you. Happy New Year!",
+              "🌙 May our midnight kiss be the first of many this year.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "New Year messages for friends",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎉 Thanks for all the laughs in 2026. Here's to more in 2027!",
+              "✨ May this year bring more plans and fewer excuses.",
+              "🥂 To friends who become family. Happy New Year!",
+              "😎 2027 is coming, and this time we'll actually keep our resolutions (or not 😂).",
+              "🎆 Happy New Year to my favorite party partner.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Profile names for New Year",
+        blocks: [
+          {
+            type: "p",
+            text: "Swap Ana for your own name and use it on WhatsApp, Instagram, Facebook or TikTok over the holidays:",
+          },
+          {
+            type: "copy",
+            items: ["✨Ana 2027✨", "🎆 Ana 🎆", "꧁Ana 2027꧂", "🥂 Ana ˚₊‧", "★彡Ana彡★ 2027", "Ana ✧ New Year", "🎉 Ana | 2027", "⋆｡°✩ Ana ✩°｡⋆"],
+          },
+        ],
+      },
+      {
+        heading: "New Year symbols to copy",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Party emojis", text: "🎆 🎇 ✨ 🥂 🍾 🎉 🎊 🎈 ⏳ ⌛ 🕛 🌟 💫 🌙 ❤️ 🎶 🎁" },
+              { label: "Decorative symbols", text: "★ ☆ ✧ ✦ ✩ ✪ ⋆ ˚ ₊ ‧ ｡ ° ꧁ ꧂ ༺ ༻ 彡 『 』 ╰┈➤ ❥ ♡" },
+            ],
+          },
+          {
+            type: "note",
+            text: "⏳ Tip: countdown posts get lots of attention on New Year's Eve. Try something like \"⏳ 10… 9… 8… 𝓗𝓪𝓹𝓹𝔂 2027! 🎆\" in your story just before midnight.",
+          },
+          { type: "p", text: "Find hundreds more in [symbol fonts](symbols)." },
+        ],
+      },
+      {
+        heading: "How to copy and paste this text",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Tap \"Copy\" on the wish or style you want (or long-press the text to select it).",
+              "Open WhatsApp, Instagram, Facebook or TikTok.",
+              "Paste the text into your status, story, bio or message.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a letter shows up as an empty box, don't worry: you didn't do anything wrong. We explain why in [why fancy text sometimes shows boxes](blog:squareBoxes).",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I write \"Happy New Year\" in fancy text?",
+        a: "Copy one of the styles on this page or type your own text into the [LetrasHub generator](home). You'll see it in more than 200 styles ready to copy.",
+      },
+      {
+        q: "Does this text work on WhatsApp and Instagram?",
+        a: "Yes. These are Unicode characters, not fonts, so they work on WhatsApp, Instagram, Facebook, TikTok, X and most Android and iPhone apps.",
+      },
+      {
+        q: "Can I use fancy text in my profile name?",
+        a: "Yes. Copy one of the names from \"Profile names for New Year\", swap the sample name for yours and paste it into your profile settings.",
+      },
+      {
+        q: "What's the shortest New Year wish?",
+        a: "\"Happy 2027! ✨\" is short, understood everywhere and looks good in any style.",
+      },
+    ],
+    outro: {
+      heading: "Keep celebrating with fancy text",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Merry Christmas in fancy text](blog:christmas)",
+            "[Cursive text](cursive)",
+            "[Gothic text](gothic)",
+            "[Aesthetic fonts](aesthetic)",
+            "[WhatsApp fonts](whatsapp)",
+            "[Instagram fonts](instagram)",
+          ],
+        },
+        { type: "p", text: "Happy New Year 2027 from everyone at LetrasHub! 🎆" },
+      ],
+    },
+    related: ["christmas", "instagramBio"],
+  },
   christmas: {
     metaTitle: "Merry Christmas in Fancy Text 🎄 Copy and Paste (2026)",
     metaDescription:

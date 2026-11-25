@@ -298,6 +298,259 @@ const posts: BlogPosts = {
     },
     related: ["instagramBio", "squareBoxes"],
   },
+  newYear2027: {
+    metaTitle: "Feliz Ano Novo 2027 com Letras Bonitas: Frases e Símbolos para Copiar | LetrasHub",
+    metaDescription:
+      "\"Feliz Ano Novo 2027\" em letras bonitas, frases curtas decoradas, símbolos e nomes de perfil prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok.",
+    title: "Feliz Ano Novo 2027 com letras bonitas: frases e símbolos para copiar",
+    excerpt:
+      "\"Feliz Ano Novo 2027\" em letras bonitas, frases curtas, mensagens para família, amor e amigos, símbolos de festa e nomes de perfil prontos para copiar.",
+    published: "2026-11-25",
+    readMinutes: 6,
+    intro:
+      "O ano está acabando e chegou a hora de mandar mensagem para todo mundo. Neste guia você encontra \"Feliz Ano Novo 2027\" escrito em letras bonitas, frases curtas decoradas, mensagens para a família, o seu amor e os amigos, símbolos de festa e nomes de perfil com estilo. Tudo pronto para copiar e colar no WhatsApp, Instagram, Facebook e TikTok. Ainda está nas mensagens de dezembro? Veja também o nosso guia de [Feliz Natal com letras bonitas](blog:christmas).",
+    sections: [
+      {
+        heading: "\"Feliz Ano Novo 2027\" em letras bonitas",
+        blocks: [
+          { type: "p", text: "Toque no estilo que você mais gostar, copie e cole onde quiser:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓐𝓷𝓸 𝓝𝓸𝓿𝓸 2027" },
+              { label: "Gótica", text: "𝕱𝖊𝖑𝖎𝖟 𝕬𝖓𝖔 𝕹𝖔𝖛𝖔 2027" },
+              { label: "Negrito", text: "𝐅𝐞𝐥𝐢𝐳 𝐀𝐧𝐨 𝐍𝐨𝐯𝐨 𝟐𝟎𝟐𝟕" },
+              { label: "Negrito sem serifa", text: "𝗙𝗲𝗹𝗶𝘇 𝗔𝗻𝗼 𝗡𝗼𝘃𝗼 𝟮𝟬𝟮𝟳" },
+              { label: "Traço duplo", text: "𝔽𝕖𝕝𝕚𝕫 𝔸𝕟𝕠 ℕ𝕠𝕧𝕠 𝟚𝟘𝟚𝟟" },
+              { label: "Máquina de escrever", text: "𝙵𝚎𝚕𝚒𝚣 𝙰𝚗𝚘 𝙽𝚘𝚟𝚘 𝟸𝟶𝟸𝟽" },
+              { label: "Pequenas", text: "ꜰᴇʟɪᴢ ᴀɴᴏ ɴᴏᴠᴏ 2027" },
+              { label: "Bolhas", text: "Ⓕⓔⓛⓘⓩ Ⓐⓝⓞ Ⓝⓞⓥⓞ ②⓪②⑦" },
+              { label: "Largura total", text: "Ｆｅｌｉｚ　Ａｎｏ　Ｎｏｖｏ　２０２７" },
+              { label: "Maiúsculas espaçadas", text: "F E L I Z   A N O   N O V O   2 0 2 7" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Quer escrever a sua própria mensagem com esses estilos? Use o nosso [gerador de letras bonitas](home).",
+          },
+        ],
+      },
+      {
+        heading: "Feliz Ano Novo com molduras e símbolos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "꧁ Feliz Ano Novo 2027 ꧂",
+              "✨🎆 Feliz 2027! 🎆✨",
+              "★彡 Feliz Ano Novo 彡★",
+              "🥂 ˚₊‧ Feliz 2027 ‧₊˚ 🥂",
+              "╰┈➤ Bem-vindo, 2027 🎉",
+              "⋆｡°✩ Feliz Ano Novo ✩°｡⋆",
+              "『 Olá, 2027 』✨",
+              "🎇──── Feliz 2027 ────🎇",
+              "꧁༺ 𝓕𝓮𝓵𝓲𝔃 2027 ༻꧂",
+              "✧･ﾟ: *✧ Ano Novo ✧*:･ﾟ✧",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases curtas de Ano Novo para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "✨ Ano novo, novas metas, a mesma vontade de brilhar.",
+              "🥂 Um brinde a um 2027 cheio de coisas boas.",
+              "🎆 Que este ano traga tudo o que a gente sonhou.",
+              "⏳ 3… 2… 1… Feliz 2027! 🎉",
+              "🌟 Fechando ciclos, abrindo portas.",
+              "💫 365 novas oportunidades começam hoje.",
+              "🍾 Tchau, 2026, obrigado por tudo. Olá, 2027.",
+              "✨ Esse ano vai ser nosso.",
+              "🎇 Que a alegria desta noite dure o ano inteiro.",
+              "🕛 À meia-noite, um desejo: que você seja feliz.",
+              "🌙 O melhor ainda está por vir. Feliz Ano Novo.",
+              "🎉 Menos drama, mais festa. Feliz 2027!",
+              "💛 Obrigado por estar no meu 2026. Quero você no meu 2027.",
+              "✨ Página 1 de 365. Que seja uma grande história.",
+              "🥂 Saúde para quem está aqui e para o que vem por aí.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frases de Ano Novo para WhatsApp",
+        blocks: [
+          { type: "p", text: "Perfeitas para o seu status ou para mandar aos contatos à meia-noite:" },
+          {
+            type: "copy",
+            items: [
+              "꧁ 🎆 Feliz Ano Novo 2027! Que este ano te trate com carinho. 🎆 ꧂",
+              "✨ Desejo a você um 2027 cheio de saúde, amor e muita sorte. ✨",
+              "🥂 Que todos os seus desejos se realizem este ano. Feliz 2027!",
+              "⏳ Faltam poucas horas para 2027… prepare-se para o melhor! 🎉",
+              "🎇 Obrigado por mais um ano de amizade. Feliz Ano Novo!",
+              "💫 Ano novo, a mesma família, mais unidos do que nunca. ❤️",
+            ],
+          },
+          { type: "p", text: "Para deixar o seu nome ou status com mais estilo, veja [letras para WhatsApp](whatsapp)." },
+        ],
+      },
+      {
+        heading: "Frases de Ano Novo para Instagram",
+        blocks: [
+          { type: "p", text: "Use como legenda, nos stories ou na sua bio:" },
+          {
+            type: "copy",
+            items: [
+              "𝓞𝓵𝓪́ 2027 ✨",
+              "New year, same vibe ✧",
+              "2027: 𝐦𝐨𝐝𝐨 𝐛𝐫𝐢𝐥𝐡𝐚𝐫 𝐚𝐭𝐢𝐯𝐚𝐝𝐨 💫",
+              "✨ Capítulo novo, a mesma protagonista ✨",
+              "🥂 Um brinde a 2027",
+              "⋆｡° O que vem por aí é melhor °｡⋆",
+              "꧁ 2027 ꧂ a era das coisas bonitas",
+              "🎆 Última foto de 2026 📸",
+            ],
+          },
+          {
+            type: "p",
+            text: "Não sabe como colocar no seu perfil? Leia [como usar letras bonitas na bio do Instagram](blog:instagramBio).",
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de Ano Novo para a família",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "❤️ Obrigado, família, por estar sempre comigo. Feliz Ano Novo 2027!",
+              "🏠 Que em 2027 nunca nos falte saúde, união e amor.",
+              "✨ O melhor de cada ano é poder comemorar com vocês.",
+              "🥂 Mãe, pai: obrigado por tudo. Feliz 2027!",
+              "🎆 Que este ano a mesa continue cheia e os corações também.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de Ano Novo para o seu amor",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "💕 Quero começar 2027 do mesmo jeito que terminei 2026: com você.",
+              "✨ O meu desejo para este ano já se realizou: é você.",
+              "🥂 Mais um ano ao seu lado. Feliz 2027, amor.",
+              "❥ 365 dias a mais para te amar. Feliz Ano Novo!",
+              "🌙 Que o beijo da meia-noite seja o primeiro de muitos este ano.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Mensagens de Ano Novo para amigos",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              "🎉 Obrigado pelas risadas de 2026. Vamos por mais em 2027!",
+              "✨ Que este ano tenha mais planos e menos desculpas.",
+              "🥂 Aos amigos que viram família. Feliz Ano Novo!",
+              "😎 2027 está chegando, e desta vez a gente vai cumprir as metas (ou não 😂).",
+              "🎆 Feliz Ano Novo para a minha companhia favorita de festa.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nomes de perfil para o Ano Novo",
+        blocks: [
+          {
+            type: "p",
+            text: "Troque Ana pelo seu nome e use no WhatsApp, Instagram, Facebook ou TikTok durante as festas:",
+          },
+          {
+            type: "copy",
+            items: ["✨Ana 2027✨", "🎆 Ana 🎆", "꧁Ana 2027꧂", "🥂 Ana ˚₊‧", "★彡Ana彡★ 2027", "Ana ✧ New Year", "🎉 Ana | 2027", "⋆｡°✩ Ana ✩°｡⋆"],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos de Ano Novo para copiar",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Emojis de festa", text: "🎆 🎇 ✨ 🥂 🍾 🎉 🎊 🎈 ⏳ ⌛ 🕛 🌟 💫 🌙 🤍 🌊 🍇 🎁" },
+              { label: "Símbolos decorativos", text: "★ ☆ ✧ ✦ ✩ ✪ ⋆ ˚ ₊ ‧ ｡ ° ꧁ ꧂ ༺ ༻ 彡 『 』 ╰┈➤ ❥ ♡" },
+            ],
+          },
+          {
+            type: "note",
+            text: "🌊 Curiosidade: no Brasil, muita gente passa o Réveillon vestida de branco e pula sete ondinhas no mar, fazendo um pedido em cada uma. Coloque 🤍 e 🌊 nas suas mensagens e elas vão combinar com a virada.",
+          },
+          { type: "p", text: "Encontre centenas de símbolos em [letras com símbolos](symbols)." },
+        ],
+      },
+      {
+        heading: "Como copiar e colar essas letras",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Toque em \"Copiar\" na frase ou no estilo que quiser (ou segure o texto para selecioná-lo).",
+              "Abra o WhatsApp, Instagram, Facebook ou TikTok.",
+              "Cole o texto no seu status, stories, bio ou mensagem.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Se alguma letra aparecer como um quadradinho vazio, não se preocupe: o erro não é seu. Explicamos por que isso acontece em [por que algumas letras aparecem como quadradinhos](blog:squareBoxes).",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Como escrevo \"Feliz Ano Novo\" com letras bonitas?",
+        a: "Copie um dos estilos desta página ou escreva o seu próprio texto no [gerador do LetrasHub](home). Você verá a sua frase em mais de 200 estilos para copiar.",
+      },
+      {
+        q: "Essas letras funcionam no WhatsApp e no Instagram?",
+        a: "Sim. São caracteres Unicode, não fontes, então funcionam no WhatsApp, Instagram, Facebook, TikTok, X e na maioria dos apps de Android e iPhone.",
+      },
+      {
+        q: "Posso colocar letras bonitas no meu nome de perfil?",
+        a: "Sim. Copie um dos nomes da seção \"Nomes de perfil para o Ano Novo\", troque o nome de exemplo pelo seu e cole nas configurações do seu perfil.",
+      },
+      {
+        q: "Qual é a frase mais curta para desejar Feliz Ano Novo?",
+        a: "\"Feliz 2027! ✨\" é curta, todo mundo entende e fica bem em qualquer estilo de letra.",
+      },
+    ],
+    outro: {
+      heading: "Continue comemorando com letras bonitas",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Feliz Natal com letras bonitas](blog:christmas)",
+            "[Letras cursivas](cursive)",
+            "[Letras góticas](gothic)",
+            "[Letras aesthetic](aesthetic)",
+            "[Letras para WhatsApp](whatsapp)",
+            "[Letras para Instagram](instagram)",
+          ],
+        },
+        { type: "p", text: "Feliz Ano Novo 2027 de toda a equipe do LetrasHub! 🎆" },
+      ],
+    },
+    related: ["christmas", "instagramBio"],
+  },
   christmas: {
     metaTitle: "Feliz Natal com Letras Bonitas 🎄 Copiar e Colar (2026)",
     metaDescription:

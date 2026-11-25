@@ -20,6 +20,8 @@ export const blogSlugs: Record<BlogPostId, Partial<Record<Locale, string>>> = {
   },
   newYear2027: {
     es: "feliz-ano-nuevo-2027-letras-bonitas",
+    pt: "feliz-ano-novo-2027-letras-bonitas",
+    en: "happy-new-year-2027-fancy-text",
   },
   christmas: {
     es: "feliz-navidad-letras-bonitas",
