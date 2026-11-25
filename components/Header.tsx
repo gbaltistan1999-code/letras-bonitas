@@ -73,8 +73,10 @@ export function Header({ homeHref, labels, letterStyles, platforms, links }: Hea
           <Image
             src="/logo.png"
             alt={`LetrasHub — ${labels.home}`}
-            width={623}
-            height={160}
+            // Rendered size (h-9 = 36px; 623×160 source), so the preload fetches a
+            // ~256/384px image instead of 640/1920px.
+            width={140}
+            height={36}
             priority
             className="h-9 w-auto"
           />

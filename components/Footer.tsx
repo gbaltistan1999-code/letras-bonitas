@@ -21,7 +21,7 @@ export function Footer({ locale }: { locale: Locale }) {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1.4fr_1fr_1fr_1fr]">
         <div>
           <Link href={pathFor(locale, "home")} className="inline-flex" translate="no">
-            <Image src="/logo.png" alt={`${siteConfig.name} — ${dict.common.home}`} width={623} height={160} className="h-9 w-auto" />
+            <Image src="/logo.png" alt={`${siteConfig.name} — ${dict.common.home}`} width={140} height={36} className="h-9 w-auto" />
           </Link>
           <p className="mt-3 max-w-xs text-sm leading-6 text-muted">{dict.footer.tagline}</p>
         </div>
