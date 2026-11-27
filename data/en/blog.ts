@@ -10,6 +10,12 @@ const posts: BlogPosts = {
       "Every WhatsApp format: bold, italic, strikethrough, monospace, lists and quotes, how to combine them, why they sometimes don't work, and how to get underlined text.",
     published: "2026-11-27",
     readMinutes: 6,
+    image: {
+      src: "/blog/whatsapp-formato.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Phone showing a WhatsApp chat surrounded by bold, italic and strikethrough icons and the asterisk, tilde and underscore symbols on a purple and pink background",
+    },
     intro:
       "WhatsApp has its own text formatting, and you don't need any app to use it. This guide shows you how to use bold, italic, strikethrough and monospace by typing a few symbols or from the menu, how to make lists and quotes, how to combine styles and what to do when formatting doesn't work. At the end you'll see how to get what WhatsApp doesn't offer, like underlined text or elegant cursive.",
     sections: [

@@ -10,6 +10,12 @@ const posts: BlogPosts = {
       "Todos os formatos do WhatsApp: negrito, itálico, riscado, monoespaçado, listas e citações, como combinar, por que às vezes não funcionam e como conseguir sublinhado.",
     published: "2026-11-27",
     readMinutes: 6,
+    image: {
+      src: "/blog/whatsapp-formato.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Celular com uma conversa do WhatsApp cercado pelos ícones de negrito, itálico e riscado e pelos símbolos asterisco, til e underline sobre um fundo roxo e rosa",
+    },
     intro:
       "O WhatsApp tem a sua própria formatação de texto, e você não precisa de nenhum app para usar. Neste guia explicamos como colocar negrito, itálico, riscado e monoespaçado digitando alguns símbolos ou pelo menu, como fazer listas e citações, como combinar estilos e o que fazer quando a formatação não funciona. No final você vai ver como conseguir o que o WhatsApp não tem, como o sublinhado ou a letra cursiva elegante.",
     sections: [

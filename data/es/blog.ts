@@ -10,6 +10,12 @@ const posts: BlogPosts = {
       "Todos los formatos de WhatsApp: negrita, cursiva, tachado, monoespaciado, listas y citas, cómo combinarlos, por qué a veces no funcionan y cómo conseguir subrayado.",
     published: "2026-11-27",
     readMinutes: 6,
+    image: {
+      src: "/blog/whatsapp-formato.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Móvil con un chat de WhatsApp rodeado de los iconos de negrita, cursiva y tachado y de los símbolos asterisco, virgulilla y guion bajo sobre un fondo morado y rosa",
+    },
     intro:
       "WhatsApp tiene su propio formato de texto, y no necesitas ninguna app para usarlo. En esta guía te explicamos cómo poner negrita, cursiva, tachado y monoespaciado escribiendo unos símbolos o desde el menú, cómo hacer listas y citas, cómo combinar estilos y qué hacer cuando el formato no funciona. Al final verás cómo conseguir lo que WhatsApp no trae, como el subrayado o la letra cursiva elegante.",
     sections: [
