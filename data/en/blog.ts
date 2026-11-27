@@ -737,6 +737,12 @@ const posts: BlogPosts = {
       "\"Merry Christmas\" in fancy fonts, decorated holiday wishes, Christmas symbols and names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok.",
     published: "2026-11-25",
     readMinutes: 5,
+    image: {
+      src: "/blog/merry-christmas.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Phone showing chat messages decorated with snowflakes, hearts and stars, between a lit Christmas tree, gifts, candy canes and a snowman on a purple and pink background",
+    },
     intro:
       "Want to send a Merry Christmas that doesn't look like everyone else's? Here you'll find \"Merry Christmas\" in fancy text, decorated holiday wishes, symbols and names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok. Nothing to download, and completely free.",
     sections: [

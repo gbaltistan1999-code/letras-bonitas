@@ -760,6 +760,12 @@ const posts: BlogPosts = {
       "\"Feliz Natal\" em letras bonitas, frases natalinas decoradas, símbolos e nomes prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok.",
     published: "2026-11-25",
     readMinutes: 5,
+    image: {
+      src: "/blog/merry-christmas.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Celular com mensagens decoradas com flocos de neve, corações e estrelas, entre uma árvore de Natal iluminada, presentes, bengalas doces e um boneco de neve sobre um fundo roxo e rosa",
+    },
     intro:
       "Quer desejar um Feliz Natal diferente de todos os outros? Aqui você encontra \"Feliz Natal\" escrito em letras bonitas, frases natalinas decoradas, símbolos e nomes prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok. Sem baixar nada e totalmente grátis.",
     sections: [
