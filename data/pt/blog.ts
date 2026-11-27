@@ -1,6 +1,194 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  whatsappFormatting: {
+    metaTitle: "Como Colocar Negrito, Itálico e Riscado no WhatsApp (Guia 2026) | LetrasHub",
+    metaDescription:
+      "Aprenda a colocar negrito, itálico, riscado e monoespaçado no WhatsApp com símbolos ou pelo menu, além de listas, citações e como conseguir sublinhado e letras bonitas.",
+    title: "Como colocar negrito, itálico e riscado no WhatsApp: guia completo",
+    excerpt:
+      "Todos os formatos do WhatsApp: negrito, itálico, riscado, monoespaçado, listas e citações, como combinar, por que às vezes não funcionam e como conseguir sublinhado.",
+    published: "2026-11-27",
+    readMinutes: 6,
+    intro:
+      "O WhatsApp tem a sua própria formatação de texto, e você não precisa de nenhum app para usar. Neste guia explicamos como colocar negrito, itálico, riscado e monoespaçado digitando alguns símbolos ou pelo menu, como fazer listas e citações, como combinar estilos e o que fazer quando a formatação não funciona. No final você vai ver como conseguir o que o WhatsApp não tem, como o sublinhado ou a letra cursiva elegante.",
+    sections: [
+      {
+        heading: "Resumo rápido: os símbolos do WhatsApp",
+        blocks: [
+          { type: "p", text: "Digite o símbolo antes e depois do texto. Toque em \"Copiar\" para usar cada exemplo:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Negrito: asteriscos", text: "*texto*" },
+              { label: "Itálico: underlines", text: "_texto_" },
+              { label: "Riscado: tis", text: "~texto~" },
+              { label: "Monoespaçado: três crases", text: "```texto```" },
+              { label: "Código em linha: uma crase", text: "`texto`" },
+            ],
+          },
+          {
+            type: "note",
+            text: "💡 A crase (`) costuma ficar nos símbolos do teclado do celular. Se não encontrar, segure a tecla do apóstrofo (') ou do acento agudo.",
+          },
+        ],
+      },
+      {
+        heading: "Método 1: digitando os símbolos",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Abra uma conversa e escreva a sua mensagem.",
+              "Coloque o símbolo logo antes da primeira letra e logo depois da última, sem espaços: *oi*.",
+              "Envie. Na conversa você vai ver \"oi\" em negrito e os asteriscos somem.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Você pode formatar só uma parte da mensagem, por exemplo: \"A gente se vê às *8* na praça\". Só o 8 vai aparecer em negrito.",
+          },
+        ],
+      },
+      {
+        heading: "Método 2: pelo menu (sem símbolos)",
+        blocks: [
+          { type: "p", text: "Se não quiser decorar os símbolos, o WhatsApp deixa você escolher a formatação com o dedo:" },
+          {
+            type: "ul",
+            items: [
+              "Android: escreva a mensagem, segure uma palavra para selecioná-la, ajuste a seleção e toque nos três pontinhos (⋮). Escolha Negrito, Itálico, Riscado ou Monoespaçado.",
+              "iPhone: escreva a mensagem, segure o texto, toque em \"Selecionar\" e depois em \"Formatar\". Escolha o estilo que quiser.",
+            ],
+          },
+          { type: "p", text: "O WhatsApp coloca os símbolos para você, então o resultado é o mesmo do método 1." },
+        ],
+      },
+      {
+        heading: "Como combinar estilos",
+        blocks: [
+          { type: "p", text: "Você pode colocar vários símbolos em volta do mesmo texto. Feche na ordem contrária à que abriu:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Negrito + itálico", text: "*_texto_*" },
+              { label: "Negrito + riscado", text: "*~texto~*" },
+              { label: "Itálico + riscado", text: "_~texto~_" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Listas, citações e código",
+        blocks: [
+          { type: "p", text: "Desde 2024, o WhatsApp também permite organizar mensagens longas. Comece uma linha nova com estes símbolos e um espaço:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Lista com marcadores: hífen e espaço", text: "- Pão\n- Leite\n- Ovos" },
+              { label: "Lista numerada: número, ponto e espaço", text: "1. Comprar\n2. Cozinhar\n3. Comer" },
+              { label: "Citação: sinal de maior e espaço", text: "> Amanhã não tem aula" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Listas e citações são muito úteis em grupos: para a lista de compras, a escala de um time ou para responder a uma frase específica.",
+          },
+        ],
+      },
+      {
+        heading: "Por que a formatação não funciona?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Tem um espaço junto do símbolo: \"* oi *\" não funciona; escreva \"*oi*\".",
+              "Falta o símbolo de fechamento: se você escrever \"*oi\", o asterisco fica visível.",
+              "O símbolo está grudado em outras letras, por exemplo no meio de uma palavra: formate a palavra inteira.",
+              "Você usou um símbolo parecido: o riscado precisa do til (~), não de um hífen, e o monoespaçado precisa de crases (`), não de aspas.",
+              "Você está usando no seu nome ou recado: ali o WhatsApp não aplica a formatação e os símbolos aparecem do jeito que estão. Para esses campos use letras Unicode (explicamos abaixo).",
+              "O seu app está desatualizado: listas e citações só funcionam em versões recentes do WhatsApp.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "O que o WhatsApp não tem: sublinhado e letras bonitas",
+        blocks: [
+          {
+            type: "p",
+            text: "A formatação do WhatsApp não inclui sublinhado, letra cursiva elegante, letras em círculos nem cores. Para isso você pode usar letras Unicode: são caracteres especiais que você copia e cola como texto normal.",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Sublinhado", text: "T̲e̲x̲t̲o̲ s̲u̲b̲l̲i̲n̲h̲a̲d̲o̲" },
+              { label: "Cursiva elegante", text: "𝓒𝓾𝓻𝓼𝓲𝓿𝓪 𝓮𝓵𝓮𝓰𝓪𝓷𝓽𝓮" },
+              { label: "Círculos", text: "Ⓛⓔⓣⓡⓐⓢ ⓔⓜ ⓒⓘ́ⓡⓒⓤⓛⓞⓢ" },
+              { label: "Gótica", text: "𝕲𝖔́𝖙𝖎𝖈𝖆" },
+              { label: "De cabeça para baixo", text: "oxᴉɐq ɐɹɐd ɐɔ̧ǝqɐɔ ǝꓷ" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Ao contrário da formatação do WhatsApp, essas letras também funcionam no seu nome, no recado, nos nomes de grupos e no status. Digite o seu texto no [gerador de letras para WhatsApp](whatsapp) ou experimente as [letras sublinhadas](underline).",
+          },
+        ],
+      },
+      {
+        heading: "Formatação do WhatsApp ou letras Unicode?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Para mensagens normais: use a formatação do WhatsApp. É mais fácil de ler, funciona em todos os celulares e os leitores de tela entendem.",
+              "Para o seu nome, recado ou nome de grupo: use letras Unicode, porque ali a formatação do WhatsApp não é aplicada.",
+              "Para estilos especiais (sublinhado, cursiva elegante, círculos): use letras Unicode, só em palavras curtas.",
+              "Se alguém vir quadradinhos no lugar das letras, é por causa do celular da pessoa. Explicamos em [por que algumas letras aparecem como quadradinhos](blog:squareBoxes).",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Como coloco negrito no WhatsApp?",
+        a: "Escreva a palavra entre asteriscos, por exemplo *oi*, e envie a mensagem. Você também pode selecionar o texto e escolher \"Negrito\" no menu.",
+      },
+      {
+        q: "Como sublinhar no WhatsApp?",
+        a: "O WhatsApp não tem sublinhado próprio. Você pode usar [letras sublinhadas](underline) Unicode: digite o seu texto, copie e cole na conversa.",
+      },
+      {
+        q: "Funciona no WhatsApp Web?",
+        a: "Sim. Os mesmos símbolos (*, _, ~ e ```) funcionam no WhatsApp Web e no app para computador.",
+      },
+      {
+        q: "A outra pessoa vê a formatação?",
+        a: "Sim. A formatação vai junto com a mensagem e a outra pessoa vê do mesmo jeito, desde que o WhatsApp dela esteja atualizado.",
+      },
+      {
+        q: "Posso colocar negrito no meu nome do WhatsApp?",
+        a: "Com asteriscos não, porque o nome não aceita formatação. Use letras em negrito Unicode, como 𝐀𝐧𝐚, nas [letras em negrito](bold).",
+      },
+    ],
+    outro: {
+      heading: "Mais guias e estilos para WhatsApp",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[Letras para WhatsApp](whatsapp)",
+            "[Letras riscadas](strike)",
+            "[Letras sublinhadas](underline)",
+            "[Letras em negrito](bold)",
+            "[Feliz aniversário com letras bonitas](blog:birthday)",
+          ],
+        },
+      ],
+    },
+    related: ["birthday", "squareBoxes"],
+  },
   birthday: {
     metaTitle: "Feliz Aniversário com Letras Bonitas 🎂 Frases e Símbolos para Copiar | LetrasHub",
     metaDescription:

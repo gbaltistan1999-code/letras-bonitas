@@ -1,6 +1,194 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  whatsappFormatting: {
+    metaTitle: "How to Bold, Italicize and Strikethrough Text in WhatsApp (2026 Guide) | LetrasHub",
+    metaDescription:
+      "Learn how to use bold, italic, strikethrough and monospace in WhatsApp with symbols or from the menu, plus lists, quotes, and how to get underlined and fancy text.",
+    title: "How to use bold, italic and strikethrough in WhatsApp: the complete guide",
+    excerpt:
+      "Every WhatsApp format: bold, italic, strikethrough, monospace, lists and quotes, how to combine them, why they sometimes don't work, and how to get underlined text.",
+    published: "2026-11-27",
+    readMinutes: 6,
+    intro:
+      "WhatsApp has its own text formatting, and you don't need any app to use it. This guide shows you how to use bold, italic, strikethrough and monospace by typing a few symbols or from the menu, how to make lists and quotes, how to combine styles and what to do when formatting doesn't work. At the end you'll see how to get what WhatsApp doesn't offer, like underlined text or elegant cursive.",
+    sections: [
+      {
+        heading: "Quick reference: WhatsApp's symbols",
+        blocks: [
+          { type: "p", text: "Type the symbol before and after the text. Tap \"Copy\" to use each example:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold: asterisks", text: "*text*" },
+              { label: "Italic: underscores", text: "_text_" },
+              { label: "Strikethrough: tildes", text: "~text~" },
+              { label: "Monospace: three backticks", text: "```text```" },
+              { label: "Inline code: one backtick", text: "`text`" },
+            ],
+          },
+          {
+            type: "note",
+            text: "💡 The backtick (`) is usually in your phone keyboard's symbols section. If you can't find it, long-press the apostrophe (') key.",
+          },
+        ],
+      },
+      {
+        heading: "Method 1: typing the symbols",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Open a chat and type your message.",
+              "Put the symbol right before the first letter and right after the last one, with no spaces: *hello*.",
+              "Send it. In the chat you'll see \"hello\" in bold and the asterisks disappear.",
+            ],
+          },
+          {
+            type: "p",
+            text: "You can format just part of a message, for example: \"See you at *8* in the park\". Only the 8 will be bold.",
+          },
+        ],
+      },
+      {
+        heading: "Method 2: from the menu (no symbols)",
+        blocks: [
+          { type: "p", text: "If you'd rather not memorize the symbols, WhatsApp lets you pick the format with a tap:" },
+          {
+            type: "ul",
+            items: [
+              "Android: type your message, long-press a word to select it, adjust the selection and tap the three dots (⋮). Choose Bold, Italic, Strikethrough or Monospace.",
+              "iPhone: type your message, tap and hold the text, tap \"Select\" and then \"Format\". Choose the style you want.",
+            ],
+          },
+          { type: "p", text: "WhatsApp adds the symbols for you, so the result is the same as with method 1." },
+        ],
+      },
+      {
+        heading: "How to combine styles",
+        blocks: [
+          { type: "p", text: "You can put several symbols around the same text. Close them in the reverse order you opened them:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold + italic", text: "*_text_*" },
+              { label: "Bold + strikethrough", text: "*~text~*" },
+              { label: "Italic + strikethrough", text: "_~text~_" },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Lists, quotes and code",
+        blocks: [
+          { type: "p", text: "Since 2024, WhatsApp also lets you organize long messages. Start a new line with these symbols and a space:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Bulleted list: hyphen and space", text: "- Bread\n- Milk\n- Eggs" },
+              { label: "Numbered list: number, period and space", text: "1. Shop\n2. Cook\n3. Eat" },
+              { label: "Quote: greater-than sign and space", text: "> No school tomorrow" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Lists and quotes are especially handy in groups: for shopping lists, team schedules or replying to a specific line.",
+          },
+        ],
+      },
+      {
+        heading: "Why isn't my formatting working?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "There's a space next to the symbol: \"* hello *\" won't work; type \"*hello*\".",
+              "The closing symbol is missing: if you type \"*hello\", the asterisk stays visible.",
+              "The symbol is stuck to other letters, for example in the middle of a word: format the whole word instead.",
+              "You used a similar-looking symbol: strikethrough needs a tilde (~), not a hyphen, and monospace needs backticks (`), not quotation marks.",
+              "You're using it in your name or About: WhatsApp doesn't apply formatting there, so the symbols show as they are. Use Unicode text for those fields (see below).",
+              "Your app is out of date: lists and quotes only work in recent versions of WhatsApp.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What WhatsApp doesn't have: underline and fancy text",
+        blocks: [
+          {
+            type: "p",
+            text: "WhatsApp's formatting doesn't include underline, elegant cursive, bubble letters or colors. For those you can use Unicode text: special characters you copy and paste like normal text.",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Underline", text: "U̲n̲d̲e̲r̲l̲i̲n̲e̲d̲ t̲e̲x̲t̲" },
+              { label: "Fancy cursive", text: "𝓕𝓪𝓷𝓬𝔂 𝓬𝓾𝓻𝓼𝓲𝓿𝓮" },
+              { label: "Bubbles", text: "Ⓑⓤⓑⓑⓛⓔ ⓛⓔⓣⓣⓔⓡⓢ" },
+              { label: "Gothic", text: "𝕲𝖔𝖙𝖍𝖎𝖈" },
+              { label: "Upside down", text: "uʍop ǝpᴉsd∩" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Unlike WhatsApp's formatting, this text also works in your name, your About, group names and status updates. Type your text into the [WhatsApp font generator](whatsapp) or try [underline text](underline).",
+          },
+        ],
+      },
+      {
+        heading: "WhatsApp formatting or Unicode text?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "For normal messages: use WhatsApp's formatting. It's easier to read, works on every phone and screen readers understand it.",
+              "For your name, About or a group name: use Unicode text, because WhatsApp's formatting doesn't apply there.",
+              "For special styles (underline, cursive, bubbles): use Unicode text, and only on short words.",
+              "If someone sees boxes instead of letters, it's because of their phone. We explain why in [why fancy text sometimes shows boxes](blog:squareBoxes).",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I make text bold in WhatsApp?",
+        a: "Put the word between asterisks, like *hello*, and send the message. You can also select the text and choose \"Bold\" from the menu.",
+      },
+      {
+        q: "How do I underline text in WhatsApp?",
+        a: "WhatsApp has no built-in underline. You can use Unicode [underline text](underline): type your text, copy it and paste it into the chat.",
+      },
+      {
+        q: "Does it work on WhatsApp Web?",
+        a: "Yes. The same symbols (*, _, ~ and ```) work on WhatsApp Web and the desktop app.",
+      },
+      {
+        q: "Does the other person see the formatting?",
+        a: "Yes. The formatting is sent with the message and the other person sees it the same way, as long as their WhatsApp is up to date.",
+      },
+      {
+        q: "Can I make my WhatsApp name bold?",
+        a: "Not with asterisks, because the name field doesn't support formatting. Use Unicode bold letters, like 𝐀𝐧𝐚, from [bold text](bold).",
+      },
+    ],
+    outro: {
+      heading: "More WhatsApp guides and styles",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "[WhatsApp fonts](whatsapp)",
+            "[Strikethrough text](strike)",
+            "[Underline text](underline)",
+            "[Bold text](bold)",
+            "[Happy Birthday in fancy text](blog:birthday)",
+          ],
+        },
+      ],
+    },
+    related: ["birthday", "squareBoxes"],
+  },
   birthday: {
     metaTitle: "Happy Birthday in Fancy Text 🎂 Wishes and Symbols to Copy | LetrasHub",
     metaDescription:

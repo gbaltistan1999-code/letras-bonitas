@@ -40,7 +40,8 @@ export function CopyList({ items: raw, labels }: { items: CopyItem[]; labels: { 
               ref={(el) => {
                 refs.current[i] = el;
               }}
-              className="fancy-output !mt-0 text-lg !text-ink"
+              // pre-line: multi-line items (e.g. a WhatsApp list example) keep their line breaks.
+              className="fancy-output !mt-0 whitespace-pre-line text-lg !text-ink"
             >
               {item.text}
             </p>

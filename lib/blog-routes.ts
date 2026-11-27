@@ -10,10 +10,23 @@
 import { locales, type Locale } from "./site-config";
 import type { StylePageKey } from "./routes";
 
-export const blogPostIds = ["birthday", "newYear2027", "christmas", "instagramBio", "squareBoxes", "freeFireNick"] as const;
+export const blogPostIds = [
+  "whatsappFormatting",
+  "birthday",
+  "newYear2027",
+  "christmas",
+  "instagramBio",
+  "squareBoxes",
+  "freeFireNick",
+] as const;
 export type BlogPostId = (typeof blogPostIds)[number];
 
 export const blogSlugs: Record<BlogPostId, Partial<Record<Locale, string>>> = {
+  whatsappFormatting: {
+    es: "como-poner-negrita-cursiva-tachado-whatsapp",
+    pt: "como-colocar-negrito-italico-riscado-whatsapp",
+    en: "whatsapp-bold-italic-strikethrough",
+  },
   birthday: {
     es: "feliz-cumpleanos-letras-bonitas",
     pt: "feliz-aniversario-letras-bonitas",
@@ -82,18 +95,18 @@ export const postsForPage: Record<StylePageKey, BlogPostId[]> = {
   cursive: ["birthday", "christmas"],
   gothic: ["newYear2027", "christmas"],
   small: ["instagramBio", "squareBoxes"],
-  strike: ["squareBoxes", "instagramBio"],
+  strike: ["whatsappFormatting", "squareBoxes"],
   nick: ["freeFireNick", "instagramBio"],
   freefire: ["freeFireNick", "squareBoxes"],
   instagram: ["instagramBio", "birthday"],
   tiktok: ["instagramBio", "birthday"],
-  whatsapp: ["birthday", "christmas"],
+  whatsapp: ["whatsappFormatting", "birthday"],
   discord: ["squareBoxes", "freeFireNick"],
-  bold: ["instagramBio", "birthday"],
-  italic: ["instagramBio", "squareBoxes"],
+  bold: ["whatsappFormatting", "instagramBio"],
+  italic: ["whatsappFormatting", "instagramBio"],
   bubble: ["birthday", "newYear2027"],
   square: ["squareBoxes", "freeFireNick"],
-  underline: ["squareBoxes", "instagramBio"],
+  underline: ["whatsappFormatting", "squareBoxes"],
   upsideDown: ["squareBoxes", "birthday"],
   weird: ["squareBoxes", "freeFireNick"],
   symbols: ["christmas", "newYear2027"],
