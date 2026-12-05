@@ -11,6 +11,7 @@ import { locales, type Locale } from "./site-config";
 import type { StylePageKey } from "./routes";
 
 export const blogPostIds = [
+  "valentines",
   "whatsappFormatting",
   "birthday",
   "newYear2027",
@@ -22,6 +23,12 @@ export const blogPostIds = [
 export type BlogPostId = (typeof blogPostIds)[number];
 
 export const blogSlugs: Record<BlogPostId, Partial<Record<Locale, string>>> = {
+  valentines: {
+    es: "feliz-san-valentin-letras-bonitas",
+    // Brazil's Valentine's Day is "Dia dos Namorados" (June 12), the term Brazilians search for.
+    pt: "feliz-dia-dos-namorados-letras-bonitas",
+    en: "happy-valentines-day-fancy-text",
+  },
   whatsappFormatting: {
     es: "como-poner-negrita-cursiva-tachado-whatsapp",
     pt: "como-colocar-negrito-italico-riscado-whatsapp",
@@ -110,7 +117,7 @@ export const postsForPage: Record<StylePageKey, BlogPostId[]> = {
   upsideDown: ["squareBoxes", "birthday"],
   weird: ["squareBoxes", "freeFireNick"],
   symbols: ["christmas", "newYear2027"],
-  aesthetic: ["instagramBio", "birthday"],
+  aesthetic: ["instagramBio", "valentines"],
   gamer: ["freeFireNick", "squareBoxes"],
-  kaomoji: ["birthday", "squareBoxes"],
+  kaomoji: ["valentines", "birthday"],
 };

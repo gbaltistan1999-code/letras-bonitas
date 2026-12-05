@@ -1,6 +1,215 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  valentines: {
+    metaTitle: "Happy Valentine's Day in Fancy Text 💘 Copy and Paste",
+    metaDescription: "\"Happy Valentine's Day\" in fancy text: love quotes, \"I love you\" in cool fonts, heart symbols and couple names to copy and paste into WhatsApp and Instagram.",
+    title: "Happy Valentine's Day in fancy text: love quotes, hearts and symbols to copy",
+    excerpt: "\"Happy Valentine's Day\" and \"I love you\" in fancy text, quotes for your partner and friends, heart symbols and couple names ready to copy and paste.",
+    published: "2026-12-06",
+    readMinutes: 5,
+    image: {
+      src: "/blog/happy-valentines-day.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Happy Valentine's Day written in four fancy text styles: cursive, gothic, bold and capitals, on a purple and pink background with red roses, a gift box, heart balloons and a love letter",
+    },
+    intro: "Want your February 14 message to stand out? Here's \"Happy Valentine's Day\" and \"I love you\" in fancy text, decorated love quotes, heart symbols and couple names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok. Free, with nothing to download.",
+    sections: [
+      {
+        heading: "\"Happy Valentine's Day\" in fancy text",
+        blocks: [
+          {
+            type: "p",
+            text: "Want to write your own message? Use our [fancy text generator](home) and pick from more than 200 styles. Or tap Copy on your favorite style below:",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Bold cursive", text: "𝓗𝓪𝓹𝓹𝔂 𝓥𝓪𝓵𝓮𝓷𝓽𝓲𝓷𝓮'𝓼 𝓓𝓪𝔂" },
+              { label: "Cursive", text: "ℋ𝒶𝓅𝓅𝓎 𝒱𝒶𝓁ℯ𝓃𝓉𝒾𝓃ℯ'𝓈 𝒟𝒶𝓎" },
+              { label: "Gothic", text: "ℌ𝔞𝔭𝔭𝔶 𝔙𝔞𝔩𝔢𝔫𝔱𝔦𝔫𝔢'𝔰 𝔇𝔞𝔶" },
+              { label: "Bold gothic", text: "𝕳𝖆𝖕𝖕𝖞 𝖁𝖆𝖑𝖊𝖓𝖙𝖎𝖓𝖊'𝖘 𝕯𝖆𝖞" },
+              { label: "Bold", text: "𝐇𝐚𝐩𝐩𝐲 𝐕𝐚𝐥𝐞𝐧𝐭𝐢𝐧𝐞'𝐬 𝐃𝐚𝐲" },
+              { label: "Italic", text: "𝘏𝘢𝘱𝘱𝘺 𝘝𝘢𝘭𝘦𝘯𝘵𝘪𝘯𝘦'𝘴 𝘋𝘢𝘺" },
+              { label: "Double-struck", text: "ℍ𝕒𝕡𝕡𝕪 𝕍𝕒𝕝𝕖𝕟𝕥𝕚𝕟𝕖'𝕤 𝔻𝕒𝕪" },
+              { label: "Small caps", text: "ʜᴀᴘᴘʏ ᴠᴀʟᴇɴᴛɪɴᴇ'ꜱ ᴅᴀʏ" },
+              { label: "Bubble", text: "Ⓗⓐⓟⓟⓨ Ⓥⓐⓛⓔⓝⓣⓘⓝⓔ'ⓢ Ⓓⓐⓨ" },
+              { label: "Squares", text: "🅷🅰🅿🅿🆈 🆅🅰🅻🅴🅽🆃🅸🅽🅴'🆂 🅳🅰🆈" },
+              { label: "Superscript", text: "ʰᵃᵖᵖʸ ᵛᵃˡᵉⁿᵗⁱⁿᵉ'ˢ ᵈᵃʸ" },
+              { label: "Typewriter", text: "𝙷𝚊𝚙𝚙𝚢 𝚅𝚊𝚕𝚎𝚗𝚝𝚒𝚗𝚎'𝚜 𝙳𝚊𝚢" },
+            ],
+          },
+          { type: "p", text: "More styles in [Cursive text](cursive) and [Aesthetic fonts](aesthetic)." },
+        ],
+      },
+      {
+        heading: "\"I love you\" in fancy fonts",
+        blocks: [
+          { type: "p", text: "For a short message, an Instagram story or a photo of the two of you:" },
+          {
+            type: "copy",
+            items: [
+              "♡ 𝓘 𝓵𝓸𝓿𝓮 𝔂𝓸𝓾 ♡",
+              "❤ 𝕴 𝖑𝖔𝖛𝖊 𝖞𝖔𝖚 ❤",
+              "💕 ℒℴ𝓋ℯ 𝓎ℴ𝓊 💕",
+              "ʚ♡ɞ ʟᴏᴠᴇ ʏᴏᴜ ꜱᴏ ᴍᴜᴄʜ ʚ♡ɞ",
+              "💖 Ⓘ ⓛⓞⓥⓔ ⓨⓞⓤ 💖",
+              "❥ 𝕄𝕪 𝕝𝕠𝕧𝕖 ❥",
+              "🌹 𝘠𝘰𝘶'𝘳𝘦 𝘮𝘺 𝘧𝘢𝘷𝘰𝘳𝘪𝘵𝘦 𝘱𝘦𝘳𝘴𝘰𝘯 🌹",
+              "💘 𝐅𝐨𝐫𝐞𝐯𝐞𝐫 💘",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Happy Valentine's Day decorated with hearts",
+        blocks: [
+          { type: "p", text: "Ready-made combos for statuses, stories and messages:" },
+          {
+            type: "copy",
+            items: [
+              "💘 𝓗𝓪𝓹𝓹𝔂 𝓥𝓪𝓵𝓮𝓷𝓽𝓲𝓷𝓮'𝓼 𝓓𝓪𝔂 💘",
+              "♡ ℋ𝒶𝓅𝓅𝓎 𝒱𝒶𝓁ℯ𝓃𝓉𝒾𝓃ℯ'𝓈 𝒟𝒶𝓎 ♡",
+              "꧁♥ ℌ𝔞𝔭𝔭𝔶 𝔙𝔞𝔩𝔢𝔫𝔱𝔦𝔫𝔢'𝔰 𝔇𝔞𝔶 ♥꧂",
+              "❥ 𝘏𝘢𝘱𝘱𝘺 𝘝𝘢𝘭𝘦𝘯𝘵𝘪𝘯𝘦'𝘴 𝘋𝘢𝘺 ❥",
+              "⋆｡˚♡ ʜᴀᴘᴘʏ ᴠᴀʟᴇɴᴛɪɴᴇ'ꜱ ᴅᴀʏ ♡˚｡⋆",
+              "🌹 ℍ𝕒𝕡𝕡𝕪 𝕍𝕒𝕝𝕖𝕟𝕥𝕚𝕟𝕖'𝕤 𝔻𝕒𝕪 🌹",
+              "💌 𝕳𝖆𝖕𝖕𝖞 𝖁𝖆𝖑𝖊𝖓𝖙𝖎𝖓𝖊'𝖘 𝕯𝖆𝖞 💌",
+              "✨💕 𝐇𝐚𝐩𝐩𝐲 𝐕𝐚𝐥𝐞𝐧𝐭𝐢𝐧𝐞'𝐬 𝐃𝐚𝐲 💕✨",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Heart symbols to copy",
+        blocks: [
+          { type: "p", text: "Add them to any text for a romantic touch:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Text hearts", text: "♡ ♥ ❤ ❥ ❣ ღ ❦ ❧" },
+              { label: "Heart emoji", text: "❤️ 🩷 💜 💕 💖 💗 💓 💞 💘 💝" },
+              { label: "Love and romance", text: "💌 🌹 💐 💋 💍 🥰 😍 😘 🍫 🧸" },
+              { label: "Decorative", text: "ʚ♡ɞ ⋆｡˚ ✧ ꧁ ꧂ ☾ ⭑" },
+              { label: "Love kaomoji", text: "(♡˙︶˙♡)  (づ￣ ³￣)づ  ( ˘ ³˘)♥  (っ˘з(˘⌣˘ )" },
+            ],
+          },
+          { type: "p", text: "More faces on our [kaomoji](kaomoji) page." },
+        ],
+      },
+      {
+        heading: "Valentine's Day quotes in fancy text",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "For your partner", text: "💘 𝓨𝓸𝓾'𝓻𝓮 𝓶𝔂 𝓯𝓪𝓿𝓸𝓻𝓲𝓽𝓮 𝓹𝓵𝓪𝓬𝓮 💘" },
+              {
+                label: "For your partner",
+                text: "♡ 𝘌𝘷𝘦𝘳𝘺 𝘥𝘢𝘺 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘧𝘦𝘦𝘭𝘴 𝘭𝘪𝘬𝘦 𝘍𝘦𝘣𝘳𝘶𝘢𝘳𝘺 14 ♡",
+              },
+              {
+                label: "For your partner",
+                text: "🌹 ℌ𝔞𝔭𝔭𝔶 𝔙𝔞𝔩𝔢𝔫𝔱𝔦𝔫𝔢'𝔰 𝔇𝔞𝔶, 𝔪𝔶 𝔩𝔬𝔳𝔢 🌹",
+              },
+              { label: "For your crush", text: "✨ ᴡɪʟʟ ʏᴏᴜ ʙᴇ ᴍʏ ᴠᴀʟᴇɴᴛɪɴᴇ? ✨" },
+              {
+                label: "For your crush",
+                text: "💌 𝐈 𝐥𝐢𝐤𝐞 𝐲𝐨𝐮 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐲𝐨𝐮 𝐭𝐡𝐢𝐧𝐤 💌",
+              },
+              { label: "For friends", text: "💛 𝓗𝓪𝓹𝓹𝔂 𝓖𝓪𝓵𝓮𝓷𝓽𝓲𝓷𝓮'𝓼 𝓓𝓪𝔂, 𝓫𝓮𝓼𝓽𝓲𝓮𝓼 💛" },
+              { label: "For friends", text: "⭐ 𝕋𝕙𝕒𝕟𝕜𝕤 𝕗𝕠𝕣 𝕓𝕖𝕚𝕟𝕘 𝕞𝕪 𝕡𝕖𝕣𝕤𝕠𝕟 ⭐" },
+              {
+                label: "If you're single",
+                text: "🍫 𝙼𝚢 𝚅𝚊𝚕𝚎𝚗𝚝𝚒𝚗𝚎 𝚝𝚑𝚒𝚜 𝚢𝚎𝚊𝚛 𝚒𝚜 𝚌𝚑𝚘𝚌𝚘𝚕𝚊𝚝𝚎 🍫",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Couple names for WhatsApp and Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "For your profile, join both names with a heart, like 𝓔𝓶𝓶𝓪 ♡ 𝓛𝓾𝓴𝓮 or 𝐌𝐢𝐚 ❥ 𝐍𝐨𝐚𝐡. You can add your special date too: ℰ ♡ ℒ · 𝟎𝟐.𝟏𝟒.",
+          },
+          { type: "p", text: "For your shared chat or a group name:" },
+          {
+            type: "copy",
+            items: [
+              "💑 𝒰𝓈 💑",
+              "♡ 𝐌𝐲 𝐏𝐞𝐫𝐬𝐨𝐧 ♡",
+              "🌹 𝔉𝔬𝔯𝔢𝔳𝔢𝔯 𝔜𝔬𝔲𝔯𝔰 🌹",
+              "💌 𝘠𝘰𝘶 & 𝘔𝘦 💌",
+              "ʚ♡ɞ ʟᴏᴠᴇʙɪʀᴅꜱ ʚ♡ɞ",
+            ],
+          },
+          { type: "p", text: "More ideas in [WhatsApp fonts](whatsapp) and [Instagram fonts](instagram)." },
+        ],
+      },
+      {
+        heading: "How to write Happy Valentine's Day in fancy text",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Open our [fancy text generator](home).",
+              "Type \"Happy Valentine's Day\" or your full message.",
+              "Pick the style you like best.",
+              "Tap Copy and add hearts if you want.",
+              "Paste the text into WhatsApp, Instagram or wherever you want to share it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Tips for your Valentine's messages",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "If you see boxes (□): the recipient's phone doesn't have that character. The safest styles are bold, cursive and small caps. More in [why fancy text shows up as boxes](blog:squareBoxes).",
+              "Decorate just the greeting: a long message entirely in fancy letters is hard to read, and screen readers can't read it properly.",
+              "Pick one or two styles per message. Mixing many fonts looks messy.",
+              "For WhatsApp's own bold, italic and strikethrough, see the [WhatsApp formatting guide](blog:whatsappFormatting).",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I write Happy Valentine's Day in fancy text?",
+        a: "Copy one of the styles on this page, or type \"Happy Valentine's Day\" into our [generator](home) and pick the style you like best.",
+      },
+      {
+        q: "When is Valentine's Day?",
+        a: "February 14 in the US, UK, Canada, Australia and most of the world. Brazil is an exception: its Dia dos Namorados is on June 12.",
+      },
+      {
+        q: "Does it work on WhatsApp and Instagram?",
+        a: "Yes. You can paste these fonts into messages, statuses, stories, your profile name and your bio.",
+      },
+      {
+        q: "Why do some letters show up as boxes?",
+        a: "The device viewing the text doesn't have a font with that character. Bold, cursive and small caps work on almost every phone; rarer styles may not. See [why fancy text shows up as boxes](blog:squareBoxes).",
+      },
+      { q: "Is it free?", a: "Yes. All the text and the generator are free, with no sign-up or downloads." },
+    ],
+    outro: {
+      heading: "Share the love in style",
+      blocks: [
+        {
+          type: "p",
+          text: "You've got everything you need for a Valentine's message that stands out. Copy your favorite style, add some hearts, or make your own with our [fancy text generator](home). Happy Valentine's Day! 💘",
+        },
+      ],
+    },
+    related: ["birthday", "instagramBio"],
+  },
+
   whatsappFormatting: {
     metaTitle: "WhatsApp Bold, Italic and Strikethrough: Complete Guide",
     metaDescription:

@@ -1,6 +1,215 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  valentines: {
+    metaTitle: "Feliz San Valentín en Letras Bonitas 💘 Frases para Copiar",
+    metaDescription: "\"Feliz San Valentín\" en letras bonitas: frases de amor, \"te amo\" decorado, símbolos de corazón y nombres de pareja para copiar y pegar en WhatsApp e Instagram.",
+    title: "Feliz San Valentín con letras bonitas: frases, corazones y símbolos para copiar",
+    excerpt: "\"Feliz San Valentín\" y \"te amo\" en letras bonitas, frases para tu pareja y tus amigos, símbolos de corazón y nombres de pareja listos para copiar y pegar.",
+    published: "2026-12-06",
+    readMinutes: 5,
+    image: {
+      src: "/blog/feliz-san-valentin.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Feliz San Valentín escrito en cuatro estilos de letras bonitas: cursiva, gótica, negrita y mayúsculas, sobre un fondo morado y rosa con rosas rojas, un regalo, globos de corazón y una carta de amor",
+    },
+    intro: "¿Quieres que tu mensaje del 14 de febrero no se vea como todos los demás? Aquí tienes \"Feliz San Valentín\" y \"te amo\" escritos en letras bonitas, frases de amor y amistad decoradas, símbolos de corazón y nombres de pareja listos para copiar y pegar en WhatsApp, Instagram, Facebook y TikTok. Todo gratis y sin descargar nada.",
+    sections: [
+      {
+        heading: "\"Feliz San Valentín\" en letras bonitas",
+        blocks: [
+          {
+            type: "p",
+            text: "¿Quieres escribir tu propio mensaje? Usa nuestro generador de [letras bonitas para copiar y pegar](home) y elige entre más de 200 estilos. Mientras tanto, toca «Copiar» en tu estilo favorito:",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓢𝓪𝓷 𝓥𝓪𝓵𝓮𝓷𝓽𝓲́𝓷" },
+              { label: "Cursiva fina", text: "ℱℯ𝓁𝒾𝓏 𝒮𝒶𝓃 𝒱𝒶𝓁ℯ𝓃𝓉𝒾́𝓃" },
+              { label: "Gótica", text: "𝔉𝔢𝔩𝔦𝔷 𝔖𝔞𝔫 𝔙𝔞𝔩𝔢𝔫𝔱𝔦́𝔫" },
+              { label: "Gótica negrita", text: "𝕱𝖊𝖑𝖎𝖟 𝕾𝖆𝖓 𝖁𝖆𝖑𝖊𝖓𝖙𝖎́𝖓" },
+              { label: "Negrita", text: "𝐅𝐞𝐥𝐢𝐳 𝐒𝐚𝐧 𝐕𝐚𝐥𝐞𝐧𝐭𝐢́𝐧" },
+              { label: "Itálica", text: "𝘍𝘦𝘭𝘪𝘻 𝘚𝘢𝘯 𝘝𝘢𝘭𝘦𝘯𝘵𝘪́𝘯" },
+              { label: "Doble trazo", text: "𝔽𝕖𝕝𝕚𝕫 𝕊𝕒𝕟 𝕍𝕒𝕝𝕖𝕟𝕥𝕚́𝕟" },
+              { label: "Pequeñas", text: "ꜰᴇʟɪᴢ ꜱᴀɴ ᴠᴀʟᴇɴᴛɪ́ɴ" },
+              { label: "Burbujas", text: "Ⓕⓔⓛⓘⓩ Ⓢⓐⓝ Ⓥⓐⓛⓔⓝⓣⓘ́ⓝ" },
+              { label: "Cuadros", text: "🅵🅴🅻🅸🆉 🆂🅰🅽 🆅🅰🅻🅴🅽🆃🅸́🅽" },
+              { label: "Superíndice", text: "ᶠᵉˡⁱᶻ ˢᵃⁿ ᵛᵃˡᵉⁿᵗⁱ́ⁿ" },
+              { label: "Máquina de escribir", text: "𝙵𝚎𝚕𝚒𝚣 𝚂𝚊𝚗 𝚅𝚊𝚕𝚎𝚗𝚝𝚒́𝚗" },
+            ],
+          },
+          { type: "p", text: "Más estilos en [Letras cursivas](cursive) y [Letras aesthetic](aesthetic)." },
+        ],
+      },
+      {
+        heading: "\"Te amo\" y \"te quiero\" en letras bonitas",
+        blocks: [
+          { type: "p", text: "Para un mensaje corto, una historia de Instagram o la foto de los dos:" },
+          {
+            type: "copy",
+            items: [
+              "♡ 𝓣𝓮 𝓪𝓶𝓸 ♡",
+              "❤ 𝕿𝖊 𝖆𝖒𝖔 ❤",
+              "💕 𝒯ℯ 𝓆𝓊𝒾ℯ𝓇ℴ 💕",
+              "ʚ♡ɞ ᴛᴇ ǫᴜɪᴇʀᴏ ᴍᴜᴄʜᴏ ʚ♡ɞ",
+              "💖 Ⓣⓔ ⓐⓜⓞ 💖",
+              "❥ 𝕄𝕚 𝕒𝕞𝕠𝕣 ❥",
+              "🌹 𝘌𝘳𝘦𝘴 𝘮𝘪 𝘱𝘦𝘳𝘴𝘰𝘯𝘢 𝘧𝘢𝘷𝘰𝘳𝘪𝘵𝘢 🌹",
+              "💘 𝐏𝐚𝐫𝐚 𝐬𝐢𝐞𝐦𝐩𝐫𝐞 💘",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Feliz San Valentín decorado con corazones",
+        blocks: [
+          { type: "p", text: "Combinaciones listas para tus estados, historias y mensajes:" },
+          {
+            type: "copy",
+            items: [
+              "💘 𝓕𝓮𝓵𝓲𝔃 𝓢𝓪𝓷 𝓥𝓪𝓵𝓮𝓷𝓽𝓲́𝓷 💘",
+              "♡ ℱℯ𝓁𝒾𝓏 𝒮𝒶𝓃 𝒱𝒶𝓁ℯ𝓃𝓉𝒾́𝓃 ♡",
+              "꧁♥ 𝔉𝔢𝔩𝔦𝔷 𝔖𝔞𝔫 𝔙𝔞𝔩𝔢𝔫𝔱𝔦́𝔫 ♥꧂",
+              "❥ 𝘍𝘦𝘭𝘪𝘻 𝘚𝘢𝘯 𝘝𝘢𝘭𝘦𝘯𝘵𝘪́𝘯 ❥",
+              "⋆｡˚♡ ꜰᴇʟɪᴢ ꜱᴀɴ ᴠᴀʟᴇɴᴛɪ́ɴ ♡˚｡⋆",
+              "🌹 𝔽𝕖𝕝𝕚𝕫 𝕊𝕒𝕟 𝕍𝕒𝕝𝕖𝕟𝕥𝕚́𝕟 🌹",
+              "💌 𝕱𝖊𝖑𝖎𝖟 𝕾𝖆𝖓 𝖁𝖆𝖑𝖊𝖓𝖙𝖎́𝖓 💌",
+              "✨💕 𝐅𝐞𝐥𝐢𝐳 𝐒𝐚𝐧 𝐕𝐚𝐥𝐞𝐧𝐭𝐢́𝐧 💕✨",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos de corazón para copiar",
+        blocks: [
+          { type: "p", text: "Agrégalos a cualquier texto para darle un toque romántico:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Corazones de texto", text: "♡ ♥ ❤ ❥ ❣ ღ ❦ ❧" },
+              { label: "Corazones emoji", text: "❤️ 🩷 💜 💕 💖 💗 💓 💞 💘 💝" },
+              { label: "Amor y romance", text: "💌 🌹 💐 💋 💍 🥰 😍 😘 🍫 🧸" },
+              { label: "Decorativos", text: "ʚ♡ɞ ⋆｡˚ ✧ ꧁ ꧂ ☾ ⭑" },
+              { label: "Caritas de amor", text: "(♡˙︶˙♡)  (づ￣ ³￣)づ  ( ˘ ³˘)♥  (っ˘з(˘⌣˘ )" },
+            ],
+          },
+          { type: "p", text: "Más caritas en nuestra página de [kaomoji](kaomoji)." },
+        ],
+      },
+      {
+        heading: "Frases de San Valentín con letras bonitas",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Para tu pareja", text: "💘 𝓔𝓻𝓮𝓼 𝓶𝓲 𝓵𝓾𝓰𝓪𝓻 𝓯𝓪𝓿𝓸𝓻𝓲𝓽𝓸 💘" },
+              {
+                label: "Para tu pareja",
+                text: "♡ 𝘊𝘰𝘯𝘵𝘪𝘨𝘰 𝘵𝘰𝘥𝘰𝘴 𝘭𝘰𝘴 𝘥𝘪́𝘢𝘴 𝘴𝘰𝘯 14 𝘥𝘦 𝘧𝘦𝘣𝘳𝘦𝘳𝘰 ♡",
+              },
+              { label: "Para tu pareja", text: "🌹 𝔉𝔢𝔩𝔦𝔷 𝔖𝔞𝔫 𝔙𝔞𝔩𝔢𝔫𝔱𝔦́𝔫, 𝔪𝔦 𝔞𝔪𝔬𝔯 🌹" },
+              { label: "Para tu crush", text: "✨ ¿ǫᴜɪᴇʀᴇꜱ ꜱᴇʀ ᴍɪ ꜱᴀɴ ᴠᴀʟᴇɴᴛɪ́ɴ? ✨" },
+              { label: "Para tu crush", text: "💌 𝐌𝐞 𝐠𝐮𝐬𝐭𝐚𝐬 𝐦𝐚́𝐬 𝐝𝐞 𝐥𝐨 𝐪𝐮𝐞 𝐜𝐫𝐞𝐞𝐬 💌" },
+              {
+                label: "Para tus amigos",
+                text: "💛 𝓕𝓮𝓵𝓲𝔃 𝓭𝓲́𝓪 𝓭𝓮𝓵 𝓪𝓶𝓸𝓻 𝔂 𝓵𝓪 𝓪𝓶𝓲𝓼𝓽𝓪𝓭 💛",
+              },
+              { label: "Para tus amigos", text: "⭐ 𝔾𝕣𝕒𝕔𝕚𝕒𝕤 𝕡𝕠𝕣 𝕥𝕦 𝕒𝕞𝕚𝕤𝕥𝕒𝕕 ⭐" },
+              {
+                label: "Si estás soltero",
+                text: "🍫 𝙴𝚜𝚝𝚎 𝚊𝚗̃𝚘 𝚖𝚒 𝚂𝚊𝚗 𝚅𝚊𝚕𝚎𝚗𝚝𝚒́𝚗 𝚎𝚜 𝚎𝚕 𝚌𝚑𝚘𝚌𝚘𝚕𝚊𝚝𝚎 🍫",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nombres de pareja para WhatsApp e Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "Para tu perfil, une los dos nombres con un corazón, por ejemplo 𝓐𝓷𝓪 ♡ 𝓜𝓪𝓽𝓮𝓸 o 𝐋𝐮𝐧𝐚 ❥ 𝐃𝐢𝐞𝐠𝐨. También puedes poner la fecha especial: 𝒜 ♡ ℳ · 𝟏𝟒.𝟎𝟐.",
+          },
+          { type: "p", text: "Para el nombre de su chat o un grupo compartido:" },
+          {
+            type: "copy",
+            items: [
+              "💑 𝒩ℴ𝓈ℴ𝓉𝓇ℴ𝓈 💑",
+              "♡ 𝐌𝐢 𝐏𝐞𝐫𝐬𝐨𝐧𝐚 𝐅𝐚𝐯𝐨𝐫𝐢𝐭𝐚 ♡",
+              "🌹 𝔄𝔪𝔬𝔯 𝔈𝔱𝔢𝔯𝔫𝔬 🌹",
+              "💌 𝘛𝘶́ 𝘺 𝘠𝘰 💌",
+              "ʚ♡ɞ ɴᴏᴠɪᴏꜱ ʚ♡ɞ",
+            ],
+          },
+          {
+            type: "p",
+            text: "Más ideas en [Letras para WhatsApp](whatsapp) y [Letras para Instagram](instagram).",
+          },
+        ],
+      },
+      {
+        heading: "Cómo escribir Feliz San Valentín en letras bonitas",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Entra a nuestro [generador de letras bonitas](home).",
+              "Escribe \"Feliz San Valentín\" o tu mensaje completo.",
+              "Elige el estilo que más te guste.",
+              "Toca «Copiar» y añade corazones si quieres.",
+              "Pega el texto en WhatsApp, Instagram o donde lo quieras compartir.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Consejos para tus mensajes de San Valentín",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "La tilde de \"Valentín\": Unicode no tiene letras con tilde dentro de los estilos decorativos. Nuestro generador la conserva añadiéndola como carácter combinado, pero en algunos teléfonos puede verse un poco desplazada. Si pasa, decora con corazones el texto normal: 💘 Feliz San Valentín 💘.",
+              "Si ves cuadritos (□): el teléfono de quien lo recibe no tiene ese carácter. Los estilos más seguros son negrita, cursiva y pequeñas. Más detalles en [por qué algunas letras se ven como cuadritos](blog:squareBoxes).",
+              "Decora solo el saludo: un mensaje largo completamente en letras decoradas cuesta leerlo, y los lectores de pantalla no lo leen bien.",
+              "Para negrita, cursiva o tachado propios de WhatsApp, mira la [guía de formato de WhatsApp](blog:whatsappFormatting).",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Cómo escribo Feliz San Valentín con letras bonitas?",
+        a: "Copia uno de los estilos de esta página o escribe \"Feliz San Valentín\" en nuestro [generador](home) y elige el estilo que más te guste.",
+      },
+      {
+        q: "¿Cuándo es San Valentín?",
+        a: "El 14 de febrero. En México, Perú, Venezuela y otros países también se le llama Día del Amor y la Amistad, y en España y Argentina, Día de los Enamorados. En Colombia, el Amor y Amistad se celebra en septiembre.",
+      },
+      {
+        q: "¿Funciona en WhatsApp e Instagram?",
+        a: "Sí. Puedes pegar estas letras en mensajes, estados, historias, tu nombre de perfil y tu biografía.",
+      },
+      {
+        q: "¿Por qué la tilde de \"Valentín\" se ve desplazada?",
+        a: "Porque el estándar Unicode no incluye vocales con tilde en los estilos decorativos. El generador mantiene la tilde como carácter aparte, y en algunos teléfonos puede verse movida. Si pasa, usa corazones alrededor del texto normal.",
+      },
+      { q: "¿Es gratis?", a: "Sí. Todos los textos y el generador son gratis, sin registro ni descargas." },
+    ],
+    outro: {
+      heading: "Comparte el amor con estilo",
+      blocks: [
+        {
+          type: "p",
+          text: "Ya tienes todo para enviar un Feliz San Valentín diferente. Copia tu estilo favorito, combínalo con corazones o crea el tuyo en nuestro [generador de letras bonitas](home). ¡Feliz 14 de febrero! 💘",
+        },
+      ],
+    },
+    related: ["birthday", "instagramBio"],
+  },
+
   whatsappFormatting: {
     metaTitle: "Negrita, Cursiva y Tachado en WhatsApp: Guía Completa",
     metaDescription:

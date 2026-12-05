@@ -1,6 +1,224 @@
 import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
+  valentines: {
+    metaTitle: "Feliz Dia dos Namorados em Letras Bonitas: Frases e Símbolos",
+    metaDescription: "\"Feliz Dia dos Namorados\" em letras bonitas: frases de amor, \"te amo\" decorado, corações e nomes de casal para copiar e colar no WhatsApp e Instagram.",
+    title: "Feliz Dia dos Namorados com letras bonitas: frases, corações e símbolos para copiar",
+    excerpt: "\"Feliz Dia dos Namorados\" e \"te amo\" em letras bonitas, frases para o seu amor, símbolos de coração e nomes de casal prontos para copiar e colar.",
+    published: "2026-12-06",
+    readMinutes: 5,
+    image: {
+      src: "/blog/feliz-dia-dos-namorados.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Feliz Dia dos Namorados escrito em quatro estilos de letras bonitas: cursiva, gótica, negrito e maiúsculas, sobre um fundo roxo e rosa com rosas vermelhas, um presente, balões de coração e uma carta de amor",
+    },
+    intro: "Quer que a sua mensagem de Dia dos Namorados se destaque? Aqui você encontra \"Feliz Dia dos Namorados\" e \"te amo\" em letras bonitas, frases de amor decoradas, símbolos de coração e nomes de casal prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok. No Brasil a data é 12 de junho; em Portugal, 14 de fevereiro. Tudo grátis e sem baixar nada.",
+    sections: [
+      {
+        heading: "\"Feliz Dia dos Namorados\" em letras bonitas",
+        blocks: [
+          {
+            type: "p",
+            text: "Quer escrever a sua própria mensagem? Use o nosso gerador de [letras bonitas para copiar e colar](home) e escolha entre mais de 200 estilos. Enquanto isso, toque em «Copiar» no seu estilo favorito:",
+          },
+          {
+            type: "copy",
+            items: [
+              { label: "Cursiva elegante", text: "𝓕𝓮𝓵𝓲𝔃 𝓓𝓲𝓪 𝓭𝓸𝓼 𝓝𝓪𝓶𝓸𝓻𝓪𝓭𝓸𝓼" },
+              { label: "Cursiva fina", text: "ℱℯ𝓁𝒾𝓏 𝒟𝒾𝒶 𝒹ℴ𝓈 𝒩𝒶𝓂ℴ𝓇𝒶𝒹ℴ𝓈" },
+              { label: "Gótica", text: "𝔉𝔢𝔩𝔦𝔷 𝔇𝔦𝔞 𝔡𝔬𝔰 𝔑𝔞𝔪𝔬𝔯𝔞𝔡𝔬𝔰" },
+              { label: "Gótica negrito", text: "𝕱𝖊𝖑𝖎𝖟 𝕯𝖎𝖆 𝖉𝖔𝖘 𝕹𝖆𝖒𝖔𝖗𝖆𝖉𝖔𝖘" },
+              { label: "Negrito", text: "𝐅𝐞𝐥𝐢𝐳 𝐃𝐢𝐚 𝐝𝐨𝐬 𝐍𝐚𝐦𝐨𝐫𝐚𝐝𝐨𝐬" },
+              { label: "Itálico", text: "𝘍𝘦𝘭𝘪𝘻 𝘋𝘪𝘢 𝘥𝘰𝘴 𝘕𝘢𝘮𝘰𝘳𝘢𝘥𝘰𝘴" },
+              { label: "Traço duplo", text: "𝔽𝕖𝕝𝕚𝕫 𝔻𝕚𝕒 𝕕𝕠𝕤 ℕ𝕒𝕞𝕠𝕣𝕒𝕕𝕠𝕤" },
+              { label: "Pequenas", text: "ꜰᴇʟɪᴢ ᴅɪᴀ ᴅᴏꜱ ɴᴀᴍᴏʀᴀᴅᴏꜱ" },
+              { label: "Bolhas", text: "Ⓕⓔⓛⓘⓩ Ⓓⓘⓐ ⓓⓞⓢ Ⓝⓐⓜⓞⓡⓐⓓⓞⓢ" },
+              { label: "Quadrados", text: "🅵🅴🅻🅸🆉 🅳🅸🅰 🅳🅾🆂 🅽🅰🅼🅾🆁🅰🅳🅾🆂" },
+              { label: "Sobrescrito", text: "ᶠᵉˡⁱᶻ ᵈⁱᵃ ᵈᵒˢ ⁿᵃᵐᵒʳᵃᵈᵒˢ" },
+              { label: "Máquina de escrever", text: "𝙵𝚎𝚕𝚒𝚣 𝙳𝚒𝚊 𝚍𝚘𝚜 𝙽𝚊𝚖𝚘𝚛𝚊𝚍𝚘𝚜" },
+            ],
+          },
+          { type: "p", text: "Mais estilos em [Letras cursivas](cursive) e [Letras aesthetic](aesthetic)." },
+        ],
+      },
+      {
+        heading: "\"Te amo\" e \"amo você\" em letras bonitas",
+        blocks: [
+          { type: "p", text: "Para uma mensagem curta, um story no Instagram ou a foto de vocês dois:" },
+          {
+            type: "copy",
+            items: [
+              "♡ 𝓣𝓮 𝓪𝓶𝓸 ♡",
+              "❤ 𝕿𝖊 𝖆𝖒𝖔 ❤",
+              "💕 𝒜𝓂ℴ 𝓋ℴ𝒸ℯ̂ 💕",
+              "ʚ♡ɞ ᴛᴇ ᴀᴍᴏ ᴍᴜɪᴛᴏ ʚ♡ɞ",
+              "💖 Ⓣⓔ ⓐⓜⓞ 💖",
+              "❥ 𝕄𝕖𝕦 𝕒𝕞𝕠𝕣 ❥",
+              "🌹 𝘝𝘰𝘤𝘦̂ 𝘦́ 𝘢 𝘮𝘪𝘯𝘩𝘢 𝘱𝘦𝘴𝘴𝘰𝘢 𝘧𝘢𝘷𝘰𝘳𝘪𝘵𝘢 🌹",
+              "💘 𝐏𝐚𝐫𝐚 𝐬𝐞𝐦𝐩𝐫𝐞 💘",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Feliz Dia dos Namorados decorado com corações",
+        blocks: [
+          { type: "p", text: "Combinações prontas para status, stories e mensagens:" },
+          {
+            type: "copy",
+            items: [
+              "💘 𝓕𝓮𝓵𝓲𝔃 𝓓𝓲𝓪 𝓭𝓸𝓼 𝓝𝓪𝓶𝓸𝓻𝓪𝓭𝓸𝓼 💘",
+              "♡ ℱℯ𝓁𝒾𝓏 𝒟𝒾𝒶 𝒹ℴ𝓈 𝒩𝒶𝓂ℴ𝓇𝒶𝒹ℴ𝓈 ♡",
+              "꧁♥ 𝔉𝔢𝔩𝔦𝔷 𝔇𝔦𝔞 𝔡𝔬𝔰 𝔑𝔞𝔪𝔬𝔯𝔞𝔡𝔬𝔰 ♥꧂",
+              "❥ 𝘍𝘦𝘭𝘪𝘻 𝘋𝘪𝘢 𝘥𝘰𝘴 𝘕𝘢𝘮𝘰𝘳𝘢𝘥𝘰𝘴 ❥",
+              "⋆｡˚♡ ꜰᴇʟɪᴢ ᴅɪᴀ ᴅᴏꜱ ɴᴀᴍᴏʀᴀᴅᴏꜱ ♡˚｡⋆",
+              "🌹 𝔽𝕖𝕝𝕚𝕫 𝔻𝕚𝕒 𝕕𝕠𝕤 ℕ𝕒𝕞𝕠𝕣𝕒𝕕𝕠𝕤 🌹",
+              "💌 𝕱𝖊𝖑𝖎𝖟 𝕯𝖎𝖆 𝖉𝖔𝖘 𝕹𝖆𝖒𝖔𝖗𝖆𝖉𝖔𝖘 💌",
+              "✨💕 𝐅𝐞𝐥𝐢𝐳 𝐃𝐢𝐚 𝐝𝐨𝐬 𝐍𝐚𝐦𝐨𝐫𝐚𝐝𝐨𝐬 💕✨",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Símbolos de coração para copiar",
+        blocks: [
+          { type: "p", text: "Adicione a qualquer texto para dar um toque romântico:" },
+          {
+            type: "copy",
+            items: [
+              { label: "Corações de texto", text: "♡ ♥ ❤ ❥ ❣ ღ ❦ ❧" },
+              { label: "Corações emoji", text: "❤️ 🩷 💜 💕 💖 💗 💓 💞 💘 💝" },
+              { label: "Amor e romance", text: "💌 🌹 💐 💋 💍 🥰 😍 😘 🍫 🧸" },
+              { label: "Decorativos", text: "ʚ♡ɞ ⋆｡˚ ✧ ꧁ ꧂ ☾ ⭑" },
+              { label: "Carinhas de amor", text: "(♡˙︶˙♡)  (づ￣ ³￣)づ  ( ˘ ³˘)♥  (っ˘з(˘⌣˘ )" },
+            ],
+          },
+          { type: "p", text: "Mais carinhas na nossa página de [kaomoji](kaomoji)." },
+        ],
+      },
+      {
+        heading: "Frases de Dia dos Namorados com letras bonitas",
+        blocks: [
+          {
+            type: "copy",
+            items: [
+              { label: "Para o seu amor", text: "💘 𝓥𝓸𝓬𝓮̂ 𝓮́ 𝓸 𝓶𝓮𝓾 𝓵𝓾𝓰𝓪𝓻 𝓯𝓪𝓿𝓸𝓻𝓲𝓽𝓸 💘" },
+              {
+                label: "Para o seu amor",
+                text: "♡ 𝘊𝘰𝘮 𝘷𝘰𝘤𝘦̂, 𝘵𝘰𝘥𝘰 𝘥𝘪𝘢 𝘦́ 𝘋𝘪𝘢 𝘥𝘰𝘴 𝘕𝘢𝘮𝘰𝘳𝘢𝘥𝘰𝘴 ♡",
+              },
+              {
+                label: "Para o seu amor",
+                text: "🌹 𝔉𝔢𝔩𝔦𝔷 𝔇𝔦𝔞 𝔡𝔬𝔰 𝔑𝔞𝔪𝔬𝔯𝔞𝔡𝔬𝔰, 𝔪𝔢𝔲 𝔞𝔪𝔬𝔯 🌹",
+              },
+              {
+                label: "Para quem é casado",
+                text: "💍 𝐀𝐧𝐨𝐬 𝐝𝐞𝐩𝐨𝐢𝐬, 𝐞𝐮 𝐚𝐢𝐧𝐝𝐚 𝐞𝐬𝐜𝐨𝐥𝐡𝐨 𝐯𝐨𝐜𝐞̂ 💍",
+              },
+              { label: "Para o crush", text: "✨ ǫᴜᴇʀ ɴᴀᴍᴏʀᴀʀ ᴄᴏᴍɪɢᴏ? ✨" },
+              {
+                label: "Para o crush",
+                text: "💌 𝓖𝓸𝓼𝓽𝓸 𝓭𝓮 𝓿𝓸𝓬𝓮̂ 𝓶𝓪𝓲𝓼 𝓭𝓸 𝓺𝓾𝓮 𝓲𝓶𝓪𝓰𝓲𝓷𝓪 💌",
+              },
+              {
+                label: "Para quem está solteiro",
+                text: "🍫 𝙴𝚜𝚝𝚎 𝚊𝚗𝚘, 𝚖𝚎𝚞 𝚗𝚊𝚖𝚘𝚛𝚊𝚍𝚘 𝚎́ 𝚘 𝚌𝚑𝚘𝚌𝚘𝚕𝚊𝚝𝚎 🍫",
+              },
+              {
+                label: "Para quem está solteiro",
+                text: "😎 𝕊𝕠𝕝𝕥𝕖𝕚𝕣𝕠, 𝕞𝕒𝕤 𝕟𝕦𝕟𝕔𝕒 𝕤𝕠𝕫𝕚𝕟𝕙𝕠 😎",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Nomes de casal para WhatsApp e Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "No perfil, junte os dois nomes com um coração, por exemplo 𝓐𝓷𝓪 ♡ 𝓛𝓾𝓬𝓪𝓼 ou 𝐁𝐢𝐚 ❥ 𝐏𝐞𝐝𝐫𝐨. Você também pode colocar a data especial: 𝒜 ♡ ℒ · 𝟏𝟐.𝟎𝟔.",
+          },
+          { type: "p", text: "Para o nome da conversa de vocês ou de um grupo:" },
+          {
+            type: "copy",
+            items: [
+              "💑 𝒩ℴ́𝓈 𝒟ℴ𝒾𝓈 💑",
+              "♡ 𝐌𝐢𝐧𝐡𝐚 𝐏𝐞𝐬𝐬𝐨𝐚 𝐅𝐚𝐯𝐨𝐫𝐢𝐭𝐚 ♡",
+              "🌹 𝔄𝔪𝔬𝔯 𝔈𝔱𝔢𝔯𝔫𝔬 🌹",
+              "💌 𝘌𝘶 𝘦 𝘝𝘰𝘤𝘦̂ 💌",
+              "ʚ♡ɞ ɴᴀᴍᴏʀᴀᴅᴏꜱ ʚ♡ɞ",
+            ],
+          },
+          {
+            type: "p",
+            text: "Mais ideias em [Letras para WhatsApp](whatsapp) e [Letras para Instagram](instagram).",
+          },
+        ],
+      },
+      {
+        heading: "Como escrever Feliz Dia dos Namorados em letras bonitas",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Acesse o nosso [gerador de letras bonitas](home).",
+              "Digite \"Feliz Dia dos Namorados\" ou a sua mensagem completa.",
+              "Escolha o estilo de que mais gostar.",
+              "Toque em «Copiar» e adicione corações se quiser.",
+              "Cole o texto no WhatsApp, Instagram ou onde quiser compartilhar.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Dicas para as suas mensagens de Dia dos Namorados",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Acentos e ç: o Unicode não tem letras acentuadas dentro dos estilos decorativos. O nosso gerador mantém o acento como caractere combinado, mas em alguns celulares ele pode aparecer um pouco deslocado, por exemplo em \"você\" ou \"coração\". Se acontecer, decore com corações o texto normal: 💘 Te amo 💘.",
+              "Se aparecerem quadradinhos (□): o celular de quem recebe não tem esse caractere. Os estilos mais seguros são negrito, cursiva e pequenas. Saiba mais em [por que algumas letras aparecem como quadradinhos](blog:squareBoxes).",
+              "Decore só a saudação: uma mensagem longa toda em letras decoradas é difícil de ler, e os leitores de tela não a leem bem.",
+              "Para negrito, itálico ou riscado do próprio WhatsApp, veja o [guia de formatação do WhatsApp](blog:whatsappFormatting).",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Como escrevo Feliz Dia dos Namorados com letras bonitas?",
+        a: "Copie um dos estilos desta página ou digite \"Feliz Dia dos Namorados\" no nosso [gerador](home) e escolha o estilo de que mais gostar.",
+      },
+      {
+        q: "Quando é o Dia dos Namorados?",
+        a: "No Brasil, em 12 de junho, véspera do dia de Santo Antônio, o \"santo casamenteiro\". Em Portugal e na maior parte do mundo, em 14 de fevereiro, o Dia de São Valentim.",
+      },
+      {
+        q: "Funciona no WhatsApp e no Instagram?",
+        a: "Sim. Você pode colar essas letras em mensagens, status, stories, no nome do perfil e na bio.",
+      },
+      {
+        q: "Por que \"você\" e \"coração\" aparecem estranhos?",
+        a: "Porque o padrão Unicode não inclui letras acentuadas nem ç nos estilos decorativos. O gerador mantém o acento como caractere separado, e em alguns celulares ele pode aparecer deslocado. Se acontecer, use corações em volta do texto normal.",
+      },
+      { q: "É grátis?", a: "Sim. Todos os textos e o gerador são grátis, sem cadastro nem downloads." },
+    ],
+    outro: {
+      heading: "Compartilhe o amor com estilo",
+      blocks: [
+        {
+          type: "p",
+          text: "Agora você tem tudo para mandar um Feliz Dia dos Namorados diferente. Copie o seu estilo favorito, combine com corações ou crie o seu no nosso [gerador de letras bonitas](home). 💘",
+        },
+      ],
+    },
+    related: ["birthday", "instagramBio"],
+  },
+
   whatsappFormatting: {
     metaTitle: "Negrito, Itálico e Riscado no WhatsApp: Guia Completo",
     metaDescription:
