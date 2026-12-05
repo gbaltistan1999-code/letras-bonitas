@@ -73,7 +73,7 @@ const es: Dictionary = {
     label: "Blog",
     metaTitle: "Blog de LetrasHub: Guías de Letras Bonitas y Consejos | LetrasHub",
     metaDescription: "Guías y consejos para usar letras bonitas en Instagram, juegos y redes sociales: cómo pegarlas, por qué a veces fallan e ideas de nicks.",
-    h1: "Blog",
+    h1: "Blog de letras bonitas: guías y consejos",
     intro: "Guías prácticas para sacar el máximo partido a las letras bonitas: dónde funcionan, cómo evitar los cuadritos e ideas para tu perfil.",
     readMore: "Leer artículo",
     publishedOn: "Publicado el {date}",

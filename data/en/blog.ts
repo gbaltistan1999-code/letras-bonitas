@@ -2,9 +2,9 @@ import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
   whatsappFormatting: {
-    metaTitle: "How to Bold, Italicize and Strikethrough Text in WhatsApp (2026 Guide) | LetrasHub",
+    metaTitle: "WhatsApp Bold, Italic and Strikethrough: Complete Guide",
     metaDescription:
-      "Learn how to use bold, italic, strikethrough and monospace in WhatsApp with symbols or from the menu, plus lists, quotes, and how to get underlined and fancy text.",
+      "How to use bold, italic, strikethrough and monospace in WhatsApp with symbols or from the menu, plus lists, quotes, underline and fancy text.",
     title: "How to use bold, italic and strikethrough in WhatsApp: the complete guide",
     excerpt:
       "Every WhatsApp format: bold, italic, strikethrough, monospace, lists and quotes, how to combine them, why they sometimes don't work, and how to get underlined text.",
@@ -198,7 +198,7 @@ const posts: BlogPosts = {
   birthday: {
     metaTitle: "Happy Birthday in Fancy Text 🎂 Wishes and Symbols to Copy | LetrasHub",
     metaDescription:
-      "\"Happy Birthday\" in fancy text, short wishes, messages for mom, your partner and friends, and birthday symbols ready to copy and paste into WhatsApp and Instagram.",
+      "\"Happy Birthday\" in fancy text: short wishes, messages for mom, your partner and friends, and symbols to copy and paste into WhatsApp and Instagram.",
     title: "Happy Birthday in fancy text: wishes, messages and symbols to copy",
     excerpt:
       "\"Happy Birthday\" in fancy fonts, short wishes, messages for family, your partner and friends, cake and balloon symbols, and profile names for your big day.",
@@ -470,7 +470,7 @@ const posts: BlogPosts = {
     related: ["instagramBio", "squareBoxes"],
   },
   newYear2027: {
-    metaTitle: "Happy New Year 2027 in Fancy Text: Wishes and Symbols to Copy | LetrasHub",
+    metaTitle: "Happy New Year 2027 in Fancy Text: Wishes and Symbols",
     metaDescription:
       "\"Happy New Year 2027\" in fancy text, short decorated wishes, symbols and profile names ready to copy and paste into WhatsApp, Instagram, Facebook and TikTok.",
     title: "Happy New Year 2027 in fancy text: wishes and symbols to copy",

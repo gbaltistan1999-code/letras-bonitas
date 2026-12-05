@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { locales, siteConfig } from "@/lib/site-config";
+import { locales } from "@/lib/site-config";
 import { absoluteUrl, allPageKeys, pathFor } from "@/lib/routes";
 import { alternatesFor, languageAlternates } from "@/lib/seo";
 import { blogPostIds, blogPostPath, postLocales } from "@/lib/blog-routes";
@@ -9,13 +9,15 @@ import { FREE_FIRE_NAMES_PATH } from "@/lib/routes";
 /**
  * One <url> per page per language, each with xhtml:link hreflang alternates
  * to all language versions + x-default (identical to the <head> tags).
+ *
+ * lastmod is only sent for blog posts, whose dates are real. Google ignores
+ * lastmod site-wide once it finds it inaccurate, so pages without a tracked
+ * modification date leave it out rather than all sharing one made-up date.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date(`${siteConfig.legalLastUpdated}T00:00:00Z`);
   const pages = allPageKeys.flatMap((key) =>
     locales.map((locale) => ({
       url: absoluteUrl(pathFor(locale, key)),
-      lastModified,
       changeFrequency: key === "home" ? ("weekly" as const) : ("monthly" as const),
       priority: key === "home" ? 1 : ["privacy", "terms", "cookies", "disclaimer", "contact"].includes(key) ? 0.3 : 0.8,
       alternates: { languages: languageAlternates(key) },
@@ -34,7 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const spanishOnly = [
     {
       url: absoluteUrl(FREE_FIRE_NAMES_PATH),
-      lastModified: new Date("2026-11-21T00:00:00Z"),
       changeFrequency: "monthly" as const,
       priority: 0.8,
       alternates: { languages: alternatesFor((l) => (l === "es" ? FREE_FIRE_NAMES_PATH : null)) },

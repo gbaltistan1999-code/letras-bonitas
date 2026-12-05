@@ -324,7 +324,7 @@ const pages: Record<ExtraStylePageKey, StylePageContent> = {
   },
 
   underline: {
-    metaTitle: "Letras Sublinhadas para Copiar e Colar (S̲u̲b̲l̲i̲n̲h̲a̲d̲o̲) | LetrasHub",
+    metaTitle: "Letras Sublinhadas para Copiar e Colar: T̲e̲x̲t̲o̲",
     metaDescription:
       "Gerador de letras sublinhadas: s̲u̲b̲l̲i̲n̲h̲a̲d̲o̲, sublinhado duplo, ondulado e pontilhado. Copie texto sublinhado para bio, títulos e mensagens.",
     h1: "Letras sublinhadas para copiar e colar",

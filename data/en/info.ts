@@ -122,7 +122,7 @@ const info: InfoPages = {
 
   contact: {
     metaTitle: "Contact | LetrasHub",
-    metaDescription: "Contact LetrasHub with suggestions, corrections or privacy questions. Here's how to reach us by email.",
+    metaDescription: "Contact LetrasHub with suggestions, corrections, bug reports or privacy questions. Here's how to reach us by email and what to include.",
     h1: "Contact",
     label: "Contact",
     intro: "Have a suggestion, found a mistake, or have a privacy question? Email us.",

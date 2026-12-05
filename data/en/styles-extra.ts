@@ -324,7 +324,7 @@ const pages: Record<ExtraStylePageKey, StylePageContent> = {
   },
 
   underline: {
-    metaTitle: "Underline Text Generator: Copy and Paste U̲n̲d̲e̲r̲l̲i̲n̲e̲d̲ Text | LetrasHub",
+    metaTitle: "Underline Text Generator: Copy and Paste U̲n̲d̲e̲r̲l̲i̲n̲e̲",
     metaDescription:
       "Underline text generator: u̲n̲d̲e̲r̲l̲i̲n̲e̲, double underline, wavy and dotted styles. Copy underlined text for bios, headings and messages.",
     h1: "Underline text generator",

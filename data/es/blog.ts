@@ -2,9 +2,9 @@ import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
   whatsappFormatting: {
-    metaTitle: "Cómo Poner Negrita, Cursiva y Tachado en WhatsApp (Guía 2026) | LetrasHub",
+    metaTitle: "Negrita, Cursiva y Tachado en WhatsApp: Guía Completa",
     metaDescription:
-      "Aprende a poner negrita, cursiva, tachado y monoespaciado en WhatsApp con símbolos o desde el menú, más listas, citas y cómo conseguir subrayado y letras bonitas.",
+      "Cómo poner negrita, cursiva, tachado y monoespaciado en WhatsApp con símbolos o desde el menú, más listas, citas, subrayado y letras bonitas.",
     title: "Cómo poner negrita, cursiva y tachado en WhatsApp: guía completa",
     excerpt:
       "Todos los formatos de WhatsApp: negrita, cursiva, tachado, monoespaciado, listas y citas, cómo combinarlos, por qué a veces no funcionan y cómo conseguir subrayado.",
@@ -196,9 +196,9 @@ const posts: BlogPosts = {
     related: ["birthday", "squareBoxes"],
   },
   birthday: {
-    metaTitle: "Feliz Cumpleaños con Letras Bonitas 🎂 Frases y Símbolos para Copiar | LetrasHub",
+    metaTitle: "Feliz Cumpleaños en Letras Bonitas 🎂 Frases para Copiar",
     metaDescription:
-      "\"Feliz cumpleaños\" en letras bonitas, frases cortas, mensajes para mamá, tu pareja y tus amigos, y símbolos de cumpleaños listos para copiar y pegar en WhatsApp e Instagram.",
+      "\"Feliz cumpleaños\" en letras bonitas: frases cortas, mensajes para mamá, tu pareja y amigos, y símbolos para copiar y pegar en WhatsApp e Instagram.",
     title: "Feliz cumpleaños con letras bonitas: frases, mensajes y símbolos para copiar",
     excerpt:
       "\"Feliz cumpleaños\" en letras bonitas, frases cortas, mensajes para familia, pareja y amigos, símbolos de pastel y globos, y nombres de perfil para tu día.",
@@ -479,9 +479,9 @@ const posts: BlogPosts = {
     related: ["newYear2027", "instagramBio"],
   },
   newYear2027: {
-    metaTitle: "Feliz Año Nuevo 2027 con Letras Bonitas: Frases y Símbolos para Copiar | LetrasHub",
+    metaTitle: "Feliz Año Nuevo 2027 en Letras Bonitas: Frases y Símbolos",
     metaDescription:
-      "\"Feliz Año Nuevo 2027\" en letras bonitas, frases cortas decoradas, símbolos y nombres de perfil listos para copiar y pegar en WhatsApp, Instagram, Facebook y TikTok.",
+      "\"Feliz Año Nuevo 2027\" en letras bonitas: frases cortas, símbolos y nombres de perfil para copiar y pegar en WhatsApp, Instagram, Facebook y TikTok.",
     title: "Feliz Año Nuevo 2027 con letras bonitas: frases y símbolos para copiar",
     excerpt:
       "\"Feliz Año Nuevo 2027\" en letras bonitas, frases cortas, mensajes para familia, pareja y amigos, símbolos de fiesta y nombres de perfil listos para copiar.",

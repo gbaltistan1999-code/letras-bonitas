@@ -3,7 +3,7 @@ import type { HomeContent } from "@/types/content";
 const home: HomeContent = {
   metaTitle: "Letras Bonitas para Copiar y Pegar ✓ Generador de Letras | LetrasHub",
   metaDescription:
-    "Escribe tu texto y conviértelo al instante en letras bonitas: cursivas, góticas, pequeñas, tachadas y con símbolos. Copia con un toque y pega en Instagram, Free Fire, TikTok o WhatsApp.",
+    "Convierte tu texto en letras bonitas al instante: cursivas, góticas, pequeñas, tachadas y con símbolos. Copia y pega en Instagram, Free Fire o WhatsApp.",
   h1: "Letras bonitas para copiar y pegar",
   intro:
     "Escribe tu nombre, nick o frase y verás más de 200 tipos de letras diferentes al instante. Elige el que más te guste y cópialo con un solo toque.",

@@ -785,7 +785,7 @@ const pages: Record<StylePageKey, StylePageContent> = {
   discord: {
     metaTitle: "Letras para Discord: Nombre, Apodos y Formato | LetrasHub",
     metaDescription:
-      "Letras para Discord: estilos góticos, cursivos y con símbolos para tu nombre visible y apodos de servidor, más el markdown de Discord para negrita, tachado y código.",
+      "Letras para Discord: estilos góticos, cursivos y con símbolos para tu nombre y apodos de servidor, más el markdown de Discord para negrita, tachado y código.",
     h1: "Letras para Discord",
     label: "Letras para Discord",
     intro:

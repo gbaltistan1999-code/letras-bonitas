@@ -3,7 +3,7 @@ import type { HomeContent } from "@/types/content";
 const home: HomeContent = {
   metaTitle: "Fancy Text Generator: Cool Fonts to Copy and Paste | LetrasHub",
   metaDescription:
-    "Free fancy text generator: type once and get 200+ cool fonts to copy and paste — cursive, gothic, small, strikethrough and symbol styles for Instagram, Discord, TikTok and games.",
+    "Free fancy text generator: 200+ cool fonts to copy and paste, including cursive, gothic, small, strikethrough and symbols for Instagram, Discord and games.",
   h1: "Fancy text generator",
   intro:
     "Type your name, nickname or message and instantly see it in more than 200 fancy letter styles. Tap Copy on the one you like and paste it anywhere.",

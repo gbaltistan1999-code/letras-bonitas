@@ -92,7 +92,7 @@ const pages: Record<StylePageKey, StylePageContent> = {
   },
 
   gothic: {
-    metaTitle: "Gothic Text Generator: Old English Font Copy and Paste 𝔊𝔬𝔱𝔥𝔦𝔠 | LetrasHub",
+    metaTitle: "Gothic Text Generator: Old English Font to Copy 𝔊𝔬𝔱𝔥𝔦𝔠",
     metaDescription:
       "Convert text into gothic blackletter (𝔤𝔬𝔱𝔥𝔦𝔠 and bold 𝖌𝖔𝖙𝖍𝖎𝖈) — the Old English look. Copy and paste for nicknames, profiles and designs.",
     h1: "Gothic text generator",
@@ -659,7 +659,7 @@ const pages: Record<StylePageKey, StylePageContent> = {
   whatsapp: {
     metaTitle: "WhatsApp Fonts: Fancy Text and Built-in Formatting | LetrasHub",
     metaDescription:
-      "WhatsApp fonts to copy and paste — cursive, circled and upside-down text for your name, about and status — plus WhatsApp's built-in bold, italic and strikethrough.",
+      "WhatsApp fonts to copy and paste: cursive, circled and upside-down text for your name and status, plus WhatsApp's built-in bold, italic and strikethrough.",
     h1: "WhatsApp fonts and formatting",
     label: "WhatsApp fonts",
     intro:
@@ -737,7 +737,7 @@ const pages: Record<StylePageKey, StylePageContent> = {
   discord: {
     metaTitle: "Discord Fonts: Fancy Display Names and Nicknames | LetrasHub",
     metaDescription:
-      "Discord fonts to copy and paste: gothic, cursive and symbol styles for your display name and server nicknames, plus Discord markdown for bold, strikethrough and code.",
+      "Discord fonts to copy and paste: gothic, cursive and symbol styles for display names and nicknames, plus Discord markdown for bold, strikethrough and code.",
     h1: "Discord fonts for names and nicknames",
     label: "Discord fonts",
     intro:

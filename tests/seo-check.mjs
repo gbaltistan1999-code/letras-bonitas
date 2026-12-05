@@ -4,7 +4,8 @@
  *   npm run test:seo             (in another; defaults to http://localhost:3000)
  *
  * For every URL in sitemap.xml it verifies: 200 status, <html lang>, exactly
- * one <h1>, unique <title> and meta description, self-referencing canonical,
+ * one <h1>, unique <title> (max 60 chars) and meta description (max 160 chars),
+ * an og:image, self-referencing canonical,
  * reciprocal hreflang (es, pt-BR, en, x-default), parseable JSON-LD, and that
  * every internal link on the page returns 200.
  */
@@ -51,6 +52,10 @@ for (const { loc, alts } of entries) {
   if (!title) fail(loc, "missing title");
   if (!desc) fail(loc, "missing description");
   if (titles.has(title)) fail(loc, `duplicate title with ${titles.get(title)}`);
+  // Lengths in code points; past these Google truncates the snippet.
+  if ([...title].length > 60) fail(loc, `title is ${[...title].length} chars (max 60)`);
+  if ([...desc].length > 160) fail(loc, `description is ${[...desc].length} chars (max 160)`);
+  if (!head.includes('<meta property="og:image" content="https://')) fail(loc, "missing og:image");
   if (descriptions.has(desc)) fail(loc, `duplicate description with ${descriptions.get(desc)}`);
   titles.set(title, loc);
   descriptions.set(desc, loc);

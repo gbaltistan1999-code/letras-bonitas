@@ -2,9 +2,9 @@ import type { BlogPosts } from "@/types/content";
 
 const posts: BlogPosts = {
   whatsappFormatting: {
-    metaTitle: "Como Colocar Negrito, Itálico e Riscado no WhatsApp (Guia 2026) | LetrasHub",
+    metaTitle: "Negrito, Itálico e Riscado no WhatsApp: Guia Completo",
     metaDescription:
-      "Aprenda a colocar negrito, itálico, riscado e monoespaçado no WhatsApp com símbolos ou pelo menu, além de listas, citações e como conseguir sublinhado e letras bonitas.",
+      "Como colocar negrito, itálico, riscado e monoespaçado no WhatsApp com símbolos ou pelo menu, além de listas, citações, sublinhado e letras bonitas.",
     title: "Como colocar negrito, itálico e riscado no WhatsApp: guia completo",
     excerpt:
       "Todos os formatos do WhatsApp: negrito, itálico, riscado, monoespaçado, listas e citações, como combinar, por que às vezes não funcionam e como conseguir sublinhado.",
@@ -196,9 +196,9 @@ const posts: BlogPosts = {
     related: ["birthday", "squareBoxes"],
   },
   birthday: {
-    metaTitle: "Feliz Aniversário com Letras Bonitas 🎂 Frases e Símbolos para Copiar | LetrasHub",
+    metaTitle: "Feliz Aniversário em Letras Bonitas 🎂 Frases para Copiar",
     metaDescription:
-      "\"Feliz aniversário\" e \"Parabéns\" em letras bonitas, frases curtas, mensagens para mãe, namorado(a) e amigos, e símbolos de aniversário prontos para copiar e colar no WhatsApp e Instagram.",
+      "\"Feliz aniversário\" em letras bonitas: frases curtas, mensagens para mãe, namorado(a) e amigos, e símbolos para copiar e colar no WhatsApp e Instagram.",
     title: "Feliz aniversário com letras bonitas: frases, mensagens e símbolos para copiar",
     excerpt:
       "\"Feliz aniversário\" e \"Parabéns\" em letras bonitas, frases curtas, mensagens para família, amor e amigos, símbolos de bolo e balões, e nomes de perfil para o seu dia.",
@@ -493,9 +493,9 @@ const posts: BlogPosts = {
     related: ["instagramBio", "squareBoxes"],
   },
   newYear2027: {
-    metaTitle: "Feliz Ano Novo 2027 com Letras Bonitas: Frases e Símbolos para Copiar | LetrasHub",
+    metaTitle: "Feliz Ano Novo 2027 em Letras Bonitas: Frases e Símbolos",
     metaDescription:
-      "\"Feliz Ano Novo 2027\" em letras bonitas, frases curtas decoradas, símbolos e nomes de perfil prontos para copiar e colar no WhatsApp, Instagram, Facebook e TikTok.",
+      "\"Feliz Ano Novo 2027\" em letras bonitas: frases curtas, símbolos e nomes de perfil para copiar e colar no WhatsApp, Instagram, Facebook e TikTok.",
     title: "Feliz Ano Novo 2027 com letras bonitas: frases e símbolos para copiar",
     excerpt:
       "\"Feliz Ano Novo 2027\" em letras bonitas, frases curtas, mensagens para família, amor e amigos, símbolos de festa e nomes de perfil prontos para copiar.",
@@ -1030,7 +1030,7 @@ const posts: BlogPosts = {
   },
 
   squareBoxes: {
-    metaTitle: "Por Que Algumas Letras Aparecem como Quadradinhos e Como Evitar | LetrasHub",
+    metaTitle: "Por Que Letras Aparecem como Quadradinhos e Como Evitar",
     metaDescription:
       "Se suas letras bonitas aparecem como quadradinhos ou pontos de interrogação, este artigo explica a causa e quais estilos falham menos em cada aparelho.",
     title: "Por que algumas letras aparecem como quadradinhos (e como evitar)",

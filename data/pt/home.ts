@@ -3,7 +3,7 @@ import type { HomeContent } from "@/types/content";
 const home: HomeContent = {
   metaTitle: "Letras Bonitas e Diferentes para Copiar e Colar | LetrasHub",
   metaDescription:
-    "Gerador de letras bonitas: digite seu texto e veja letras diferentes na hora — cursivas, góticas, pequenas, riscadas e com símbolos. Copie com um toque e cole no Free Fire, Instagram ou WhatsApp.",
+    "Gerador de letras bonitas e diferentes: cursivas, góticas, pequenas, riscadas e com símbolos. Copie com um toque e cole no Free Fire, Instagram ou WhatsApp.",
   h1: "Letras bonitas e diferentes para copiar e colar",
   intro:
     "Digite seu nome, nick ou frase e veja mais de 200 estilos de letras diferentes na hora. Escolha o seu favorito e copie com um toque.",

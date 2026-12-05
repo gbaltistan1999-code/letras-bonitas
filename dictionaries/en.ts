@@ -73,7 +73,7 @@ const en: Dictionary = {
     label: "Blog",
     metaTitle: "LetrasHub Blog: Fancy Text Guides and Tips | LetrasHub",
     metaDescription: "Guides and tips for using fancy text on Instagram, in games and on social media: how to paste it, why it sometimes breaks, and nickname ideas.",
-    h1: "Blog",
+    h1: "Fancy text blog: guides and tips",
     intro: "Practical guides to get the most out of fancy text: where it works, how to avoid empty boxes, and ideas for your profile.",
     readMore: "Read article",
     publishedOn: "Published {date}",
